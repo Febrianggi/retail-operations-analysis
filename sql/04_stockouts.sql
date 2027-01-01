@@ -1,7 +1,7 @@
 USE pharmacy;
--- One row per product: days that closed with nothing in stock, between its first and last sale.
-DROP TABLE IF EXISTS stockouts;
-CREATE TABLE stockouts AS
+-- Closing stock per product, both locations together. Each row is valid until the day before next_date.
+DROP TABLE IF EXISTS stock_balance, stockouts;
+CREATE TABLE stock_balance (KEY (product_code, move_date)) AS
 WITH last_move AS (            -- closing balance per product, location and day
   SELECT m.product_code, l.location, m.move_date, m.qty_after,
          ROW_NUMBER() OVER (PARTITION BY m.product_code, l.location, m.move_date ORDER BY m.move_time DESC, m.row_id DESC) AS rn
@@ -12,12 +12,15 @@ WITH last_move AS (            -- closing balance per product, location and day
   FROM last_move WHERE rn = 1
 ), change_by_day AS (
   SELECT product_code, move_date, SUM(change_qty) AS change_qty FROM change_by_location GROUP BY product_code, move_date
-), balance AS (                -- both locations together, valid until the next movement
-  SELECT product_code, move_date,
-         SUM(change_qty) OVER (PARTITION BY product_code ORDER BY move_date) AS qty,
-         LEAD(move_date) OVER (PARTITION BY product_code ORDER BY move_date) AS next_date
-  FROM change_by_day
-), sold AS (
+)
+SELECT product_code, move_date,
+       SUM(change_qty) OVER (PARTITION BY product_code ORDER BY move_date) AS qty,
+       LEAD(move_date) OVER (PARTITION BY product_code ORDER BY move_date) AS next_date
+FROM change_by_day;
+
+-- One row per product: days that closed with nothing in stock, between its first and last sale.
+CREATE TABLE stockouts AS
+WITH sold AS (
   SELECT product_code, MAX(product_name) AS product_name, MAX(category) AS category,
          MIN(sale_date) AS first_sale, MAX(sale_date) AS last_sale,
          COUNT(DISTINCT sale_date) AS days_with_sales, SUM(line_total) AS revenue
@@ -27,7 +30,7 @@ WITH last_move AS (            -- closing balance per product, location and day
          SUM(CASE WHEN b.qty <= 0 THEN GREATEST(0, DATEDIFF(
                LEAST(COALESCE(b.next_date, s.last_sale + INTERVAL 1 DAY), s.last_sale + INTERVAL 1 DAY),
                GREATEST(b.move_date, s.first_sale))) ELSE 0 END) AS zero_days
-  FROM sold s JOIN balance b USING (product_code) GROUP BY s.product_code
+  FROM sold s JOIN stock_balance b USING (product_code) GROUP BY s.product_code
 )
 SELECT s.*, DATEDIFF(s.last_sale, s.first_sale) + 1 AS days_on_sale, z.zero_days
 FROM sold s JOIN zero z USING (product_code);
