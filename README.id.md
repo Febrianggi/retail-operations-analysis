@@ -41,10 +41,14 @@ Keduanya tidak punya produk atau pelanggan yang sama, jadi datanya tidak pernah 
 Tabel ini melihat ke belakang selama tiga tahun. Untuk pesanan saat ini, pakai daftar pesan ulang di dashboard atau `results/reorder_points.csv`.
 
 ## Cara membaca dashboard
-Klik **Bahasa Indonesia** di kanan atas untuk mengganti bahasa.
-- **Stok kosong:** satu baris per produk. Hijau berarti ada stok, oranye berarti kosong saat tutup. Arahkan kursor ke bagian oranye untuk melihat tanggalnya.
-- **Produk yang perlu dipesan sekarang:** pilih lama pengiriman (1, 3, atau 7 hari). **Cari produk** mencari di seluruh 982 produk.
-- **Pesanan COD yang gagal terkirim:** titik menunjukkan porsi yang gagal, garisnya selang 95%.
+Dashboard ini berbentuk lemari obat apotek. Pakai tombol di kiri untuk berpindah topik, **ID** atau **EN** untuk mengganti bahasa, dan sakelar **Lampu** untuk tema gelap.
+- **Ringkasan:** empat angka kunci dan **Yang perlu dilakukan dulu**, dengan tombol ke tiap daftar.
+- **Stok kosong:** satu rak per produk. Kotak hijau berarti ada stok, celah oranye berarti kosong saat tutup. Arahkan kursor ke celah untuk melihat tanggalnya. Urutkan, saring per kategori, atau pilih titik di grafik untuk menemukan raknya.
+- **Pesan ulang:** di **Coba satu produk**, pilih produk, lama pengiriman (1 sampai 14 hari), dan seberapa sering permintaan harus tercukupi. Putar kenopnya, atau pakai − dan +. Lampunya menyala oranye kalau sudah waktunya memesan. **Daftar pesan ulang** bisa diurutkan, dicari, dan diunduh.
+- **Stok lambat:** **Hitung fisik** menampilkan 18 produk yang catatannya mungkin keliru.
+- **Penjualan:** bandingkan tiga tahun menurut omzet, jumlah struk, atau rata-rata nilai struk, dan lihat jam tersibuk.
+- **Toko online:** warnai peta menurut COD gagal terkirim, pesanan batal, atau jumlah pesanan. Di daftarnya, titik adalah porsinya dan garis adalah selang 95%. Provinsi dengan kurang dari 50 pesanan berwarna abu-abu.
+- **Data dan metode:** definisi, pemeriksaan, batasan, dan unduhan CSV.
 
 ## Cara mengukurnya
 - Satu hari dihitung kosong kalau stok penutupan, dijumlahkan dari kedua lokasi penyimpanan, nol atau kurang. Yang dihitung hanya hari antara penjualan pertama dan terakhir produk itu.
@@ -117,4 +121,6 @@ Nugroho, D. P., Sudargo, E. R., Liong, E. C. E., dan Sutoyo, R. (2026). *IRPD: I
 
 Bakitacos. *Indonesia E-Commerce Sales & Shipping 2023–2025*. Kaggle. Lisensi: CC BY-SA 4.0; tabel `results/shopee_*.csv` diturunkan dari data ini dan memakai lisensi yang sama.
 
-Dashboard memakai font Atkinson Hyperlegible (lisensi di `assets/FONT-LICENSE.txt`).
+Batas provinsi: Deny Herianto, [*Indonesia GeoJSON & TopoJSON maps (38 provinces)*](https://github.com/denyherianto/indonesia-geojson-topojson-maps-with-38-provinces), CC BY 4.0, disederhanakan dan digabung menjadi 34 provinsi sesuai data pesanan. Ini untuk tampilan, bukan batas resmi.
+
+Dashboard memakai Chart.js 4.4.1 serta font Barlow, Courier Prime, dan DSEG7 (lisensi di `assets/`). Tekstur kayu, logam, dan kertasnya dibuat khusus untuk proyek ini.

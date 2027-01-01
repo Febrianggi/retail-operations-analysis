@@ -1,79 +1,136 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Retail Operations Analysis</title>
 <meta name="description" content="Which products a pharmacy in Central Java should reorder, and why orders from a Shopee store get cancelled.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%231E7B57' d='M0 2h16v12H0z'/%3E%3Cpath fill='%23E2711D' d='M9 2h4v12H9z'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23a9cbb9'/%3E%3Cpath fill='%231d6b4b' d='M6 3h4v3h3v4h-3v3H6v-3H3V6h3z'/%3E%3C/svg%3E">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")}catch{}</script>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header class="wrap top">
-  <nav aria-label="Sections">
-    <a href="#shelf" data-t="navShelf"></a><a href="#order" data-t="navOrder"></a><a href="#slow" data-t="navSlow"></a><a href="#months" data-t="navMonths"></a><a href="#online" data-t="navOnline"></a>
-  </nav>
-  <button id="lang" type="button"></button>
-</header>
-<main>
-  <section id="shelf" class="wrap">
-    <h1 data-t="h1"></h1>
-    <p class="lead" data-t="lead"></p>
-    <p class="key"><span><i class="in"></i><span data-t="inStock"></span></span><span><i class="out"></i><span data-t="empty"></span></span></p>
-    <div id="strips" aria-live="polite"></div>
-    <p class="note" data-t="shelfNote"></p>
+<div class="cabinet">
+  <i class="screw tl"></i><i class="screw tr"></i><i class="screw bl"></i><i class="screw br"></i>
+  <header class="side">
+    <div class="plate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><strong>Retail <br>Operations</strong></div>
+    <nav role="tablist" aria-orientation="vertical" data-al="tabsLabel">
+      <button role="tab" id="t-overview" aria-controls="overview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0M12 18l4-6"/></svg><span data-t="tabOverview"></span></button>
+      <button role="tab" id="t-empty" aria-controls="empty"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h18M3 20h18M5 11V5h4v6M11 11V7h3v4M6 20v-5h5v5"/></svg><span data-t="tabEmpty"></span></button>
+      <button role="tab" id="t-reorder" aria-controls="reorder"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M12 12V7M4.5 18.5 3 20M19.500 18.500 21 20M12 3V2"/></svg><span data-t="tabReorder"></span></button>
+      <button role="tab" id="t-slow" aria-controls="slow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10M7 21h10M8 3c0 5 8 6 8 9s-8 4-8 9M16 3c0 5-8 6-8 9s8 4 8 9"/></svg><span data-t="tabSlow"></span></button>
+      <button role="tab" id="t-sales" aria-controls="sales"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg><span data-t="tabSales"></span></button>
+      <button role="tab" id="t-online" aria-controls="online"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4zM4 8l8 4 8-4M12 12v8"/></svg><span data-t="tabOnline"></span></button>
+      <button role="tab" id="t-method" aria-controls="method"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5zM8 10h8M8 14h8"/></svg><span data-t="tabMethod"></span></button>
+    </nav>
+    <div class="switches">
+      <div><div class="rocker" role="group" data-al="langLabel"><button type="button" data-lang="id">ID</button><button type="button" data-lang="en">EN</button></div><span data-t="langLabel"></span></div>
+      <div><button type="button" id="theme" class="toggle" role="switch"><i></i></button><span data-t="lights"></span></div>
+    </div>
+  </header>
+
+  <main>
+  <p id="state" role="status"></p>
+
+  <section role="tabpanel" id="overview" aria-labelledby="t-overview" tabindex="-1" hidden>
+    <h1 data-t="h1"></h1><p class="sub" data-t="lead"></p>
+    <div class="meters" id="meters"></div>
+    <div class="split">
+      <div>
+        <figure class="device"><figcaption><h2 data-t="shareH"></h2><p data-t="shareP"></p></figcaption><div class="screen"><div class="chart"><canvas id="cShare"></canvas></div></div></figure>
+        <figure class="device"><figcaption><h2 data-t="testH"></h2><p data-t="testP"></p></figcaption><div class="screen"><div class="chart"><canvas id="cTest"></canvas></div></div></figure>
+      </div>
+      <div class="board"><h2 data-t="ovH"></h2><div id="actions"></div></div>
+    </div>
   </section>
 
-  <section class="band"><div class="wrap">
-    <h2 data-t="doH"></h2>
-    <ol class="actions"><li data-t="do1"></li><li data-t="do2"></li><li data-t="do3"></li></ol>
-  </div></section>
-
-  <section id="order" class="wrap">
-    <h2 data-t="orderH"></h2>
-    <p data-t="orderP"></p>
+  <section role="tabpanel" id="empty" aria-labelledby="t-empty" tabindex="-1" hidden>
+    <h1 data-t="emH"></h1><p class="sub" data-t="emP"></p>
     <div class="controls">
-      <fieldset><legend data-t="lead_"></legend>
-        <label><input type="radio" name="lead" value="1"><span data-t="d1"></span></label>
-        <label><input type="radio" name="lead" value="3" checked><span data-t="d3"></span></label>
-        <label><input type="radio" name="lead" value="7"><span data-t="d7"></span></label>
-      </fieldset>
-      <label class="search"><span data-t="find"></span><input id="q" type="search" autocomplete="off"></label>
+      <label><span data-t="sortBy"></span><select id="emSort"><option value="revenue_at_risk" data-t="sRisk"></option><option value="zero_days" data-t="sDays"></option><option value="pct_empty" data-t="sPct"></option></select></label>
+      <label><span data-t="category"></span><select id="emCat"></select></label>
+      <label class="grow"><span data-t="find"></span><input id="emQ" type="search" autocomplete="off"></label>
+      <p class="key"><span><i class="box"></i><span data-t="inStock"></span></span><span><i class="hole"></i><span data-t="emptyKey"></span></span></p>
     </div>
-    <p id="orderCount" role="status"></p>
-    <div class="scroll" tabindex="0" role="region" aria-labelledby="orderCount"><table id="orderT"></table></div>
-    <button id="more" type="button" class="plain"></button>
-    <h3 data-t="testH"></h3>
-    <p data-t="testP"></p>
-    <div id="test"></div>
+    <div class="rack"><p id="emCount" role="status"></p><div id="strips"></div></div>
+    <p class="after"><button type="button" id="emMore" class="key-btn"></button></p>
+    <figure class="device"><figcaption><h2 data-t="scH"></h2><p data-t="scP"></p></figcaption><div class="screen"><div class="chart tall"><canvas id="cScatter"></canvas></div></div></figure>
   </section>
 
-  <section id="slow" class="wrap">
-    <h2 data-t="slowH"></h2>
-    <p data-t="slowP"></p>
-    <div class="scroll" tabindex="0" role="region" data-al="slowH"><table id="slowT"></table></div>
+  <section role="tabpanel" id="reorder" aria-labelledby="t-reorder" tabindex="-1" hidden>
+    <h1 data-t="roH"></h1><p class="sub" data-t="roP"></p>
+    <div class="device console">
+      <div class="desk">
+        <h2 data-t="simH"></h2>
+        <label><span data-t="simProduct"></span><input id="simQ" list="products" autocomplete="off"><datalist id="products"></datalist></label>
+        <p id="simErr" class="err" role="alert"></p>
+        <div class="knobs">
+          <div class="dial"><input id="simLead" type="range" min="1" max="14" value="3"><div class="knob" data-for="simLead"><i></i></div><div class="steps"><button type="button" data-step="-1" data-for="simLead">−</button><output id="simLeadO"></output><button type="button" data-step="1" data-for="simLead">+</button></div><label for="simLead" data-t="simLead"></label></div>
+          <div class="dial"><input id="simTarget" type="range" min="80" max="99" value="95"><div class="knob" data-for="simTarget"><i></i></div><div class="steps"><button type="button" data-step="-1" data-for="simTarget">−</button><output id="simTargetO"></output><button type="button" data-step="1" data-for="simTarget">+</button></div><label for="simTarget" data-t="simTarget"></label></div>
+        </div>
+        <p class="lamp" id="lamp" role="status"></p>
+      </div>
+      <div>
+        <div class="lcds" id="simOut"></div>
+        <div class="screen"><h3 id="simChartH"></h3><p data-t="simChartP"></p><div class="chart"><canvas id="cSim"></canvas></div></div>
+      </div>
+    </div>
+    <h2 class="gap" data-t="listH"></h2>
+    <div class="controls">
+      <div><span data-t="leadLabel"></span><div class="keys" id="lead"><button type="button" data-v="1" data-t="d1"></button><button type="button" data-v="3" data-t="d3"></button><button type="button" data-v="7" data-t="d7"></button></div></div>
+      <label class="grow"><span data-t="find"></span><input id="roQ" type="search" autocomplete="off"></label>
+      <button type="button" class="key-btn" id="roCsv" data-t="csv"></button>
+    </div>
+    <div class="clipboard"><div class="sheet"><p id="roCount" role="status"></p><div class="scroll" tabindex="0" role="region" data-al="listH"><table id="roT"></table></div><button type="button" id="roMore" class="key-btn"></button></div></div>
   </section>
 
-  <section id="months" class="wrap">
-    <h2 data-t="monthsH"></h2>
-    <p data-t="monthsP"></p>
-    <div id="line" class="chart"></div>
+  <section role="tabpanel" id="slow" aria-labelledby="t-slow" tabindex="-1" hidden>
+    <h1 data-t="slH"></h1><p class="sub" data-t="slP"></p>
+    <div class="controls"><div><span data-t="show"></span><div class="keys" id="slF"><button type="button" data-v="all" data-t="fAll"></button><button type="button" data-v="count" data-t="fCount"></button><button type="button" data-v="none" data-t="fNone"></button></div></div></div>
+    <figure class="device"><figcaption><h2 data-t="slChH"></h2><p data-t="slChP"></p></figcaption><div class="screen"><div class="chart tall"><canvas id="cSlow"></canvas></div></div></figure>
+    <div class="clipboard"><div class="sheet"><p id="slCount" role="status"></p><div class="scroll" tabindex="0" role="region" data-al="slH"><table id="slT"></table></div><button type="button" id="slMore" class="key-btn"></button></div></div>
   </section>
 
-  <section id="online" class="wrap">
-    <h2 data-t="onlineH"></h2>
-    <p data-t="onlineP"></p>
-    <div class="two">
-      <div><h3 data-t="reasonH"></h3><div id="reasons"></div></div>
-      <div><h3 data-t="codH"></h3><p class="small" data-t="codP"></p><div id="cod"></div></div>
+  <section role="tabpanel" id="sales" aria-labelledby="t-sales" tabindex="-1" hidden>
+    <h1 data-t="saH"></h1><p class="sub" data-t="saP"></p>
+    <div class="split receipts">
+      <figure class="device"><figcaption><h2 data-t="saChH"></h2></figcaption>
+        <div class="controls"><div><span data-t="measure"></span><div class="keys" id="saM"><button type="button" data-v="rev" data-t="mRev"></button><button type="button" data-v="rec" data-t="mRec"></button><button type="button" data-v="avg" data-t="mAvg"></button></div></div></div>
+        <div class="screen"><div class="chart tall"><canvas id="cSales"></canvas></div></div></figure>
+      <div class="printer"><div class="slot"></div><div class="receipt" id="receipt"></div></div>
+    </div>
+    <div class="grid2">
+      <figure class="device"><figcaption><h2 data-t="hoH"></h2><p data-t="hoP"></p></figcaption><div class="screen"><div class="scroll" tabindex="0" role="region" data-al="hoH"><table id="heat"></table></div></div></figure>
+      <figure class="device"><figcaption><h2 data-t="caH"></h2><p data-t="caP"></p></figcaption><div class="screen"><div class="chart"><canvas id="cCat"></canvas></div></div></figure>
     </div>
   </section>
-</main>
-<footer class="wrap">
-  <p data-t="limits"></p>
-  <p><span data-t="src"></span> <a href="https://doi.org/10.17632/w6zjtdjk9m.3">IRPD v3</a> (CC BY 4.0), <a href="https://www.kaggle.com/datasets/bakitacos/indonesia-e-commerce-sales-and-shipping-20232025">Indonesia E-Commerce Sales &amp; Shipping</a> (CC BY-SA 4.0). <a href="https://github.com/Febrianggi/retail-operations-analysis" data-t="code"></a></p>
-</footer>
+
+  <section role="tabpanel" id="online" aria-labelledby="t-online" tabindex="-1" hidden>
+    <h1 data-t="onH"></h1><p class="sub" data-t="onP"></p>
+    <div class="device">
+      <div class="controls"><div><span data-t="colour"></span><div class="keys" id="onM"><button type="button" data-v="pct_cod_failed" data-t="oFail"></button><button type="button" data-v="pct_cancelled" data-t="oCancel"></button><button type="button" data-v="orders" data-t="oOrders"></button></div></div></div>
+      <div class="screen"><div id="map"></div><div id="legend"></div></div>
+    </div>
+    <div class="parcel"><h2 id="pvH"></h2><div id="pv"></div></div>
+    <div class="grid2">
+      <figure class="device"><figcaption><h2 data-t="reH"></h2><p data-t="reP"></p></figcaption><div class="screen"><div class="chart"><canvas id="cReason"></canvas></div></div></figure>
+      <figure class="device"><figcaption><h2 data-t="moH"></h2><p data-t="moP"></p></figcaption><div class="screen"><div class="chart"><canvas id="cMonths"></canvas></div></div></figure>
+    </div>
+  </section>
+
+  <section role="tabpanel" id="method" aria-labelledby="t-method" tabindex="-1" hidden>
+    <h1 data-t="meH"></h1>
+    <div class="binder"><div><h2 data-t="howH"></h2><dl class="defs" id="defs"></dl></div>
+      <div><h2 data-t="qH"></h2><ul id="quality"></ul><h2 data-t="liH"></h2><ul id="limits"></ul></div></div>
+    <h2 class="gap" data-t="dlH"></h2><ul id="files" class="drawers"></ul>
+  </section>
+
+  <footer><p><span data-t="src"></span> <a href="https://doi.org/10.17632/w6zjtdjk9m.3">IRPD v3</a> (CC BY 4.0), <a href="https://www.kaggle.com/datasets/bakitacos/indonesia-e-commerce-sales-and-shipping-20232025">Indonesia E-Commerce Sales &amp; Shipping</a> (CC BY-SA 4.0), <a href="https://github.com/denyherianto/indonesia-geojson-topojson-maps-with-38-provinces" data-t="mapSrc"></a> (CC BY 4.0). <a href="https://github.com/Febrianggi/retail-operations-analysis" data-t="code"></a></p></footer>
+  </main>
+</div>
 <div id="tip" role="tooltip" hidden></div>
+<script src="assets/vendor/chart-4.4.1.umd.js"></script>
+<script src="assets/text.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>

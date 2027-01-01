@@ -41,9 +41,14 @@ The two share no products or customers, so their data are never combined. Bahasa
 This table looks back over three years. For what to order now, use the reorder list in the dashboard or `results/reorder_points.csv`.
 
 ## How to read the dashboard
-- **Empty shelves:** one strip per product. Green is in stock, orange is empty at closing time. Point at an orange part to see the dates.
-- **Products to reorder now:** choose how long delivery takes (1, 3 or 7 days). **Find a product** searches all 982 products.
-- **Failed cash-on-delivery orders:** the dot is the share that failed, the line its 95% interval.
+The dashboard looks like a pharmacy's medicine cabinet. Use the buttons on the left to move between topics, **ID** or **EN** to change the language, and the **Lights** switch for the dark theme.
+- **Overview:** four key figures and **What to do first**, with a button to each list.
+- **Empty shelves:** one shelf per product. Green boxes mean it was in stock, an orange gap means it was empty at closing time. Point at a gap to see its dates. Sort, filter by category, or select a dot in the chart to find its shelf.
+- **Reorder:** in **Try a product**, choose a product, how long delivery takes (1 to 14 days) and how often demand must be covered. Turn the knobs, or use − and +. The lamp turns orange when it is time to reorder. **Reorder list** can be sorted, searched and downloaded.
+- **Slow stock:** **Count by hand** shows the 18 products whose records may be wrong.
+- **Sales:** compare the three years by revenue, receipts or average receipt, and see the busiest hours.
+- **Online store:** colour the map by failed cash on delivery, cancelled orders or number of orders. In the list, the dot is the share and the line its 95% interval. Provinces with fewer than 50 orders are grey.
+- **Data and method:** definitions, checks, limits and CSV downloads.
 
 ## How it is measured
 - A day counts as empty when the closing stock, added over both storage locations, is zero or less. Only days between a product's first and last sale count.
@@ -116,4 +121,6 @@ Nugroho, D. P., Sudargo, E. R., Liong, E. C. E., and Sutoyo, R. (2026). *IRPD: I
 
 Bakitacos. *Indonesia E-Commerce Sales & Shipping 2023–2025*. Kaggle. Licence: CC BY-SA 4.0; the `results/shopee_*.csv` tables are derived from it and carry the same licence.
 
-The dashboard uses the Atkinson Hyperlegible font (licence in `assets/FONT-LICENSE.txt`).
+Province boundaries: Deny Herianto, [*Indonesia GeoJSON & TopoJSON maps (38 provinces)*](https://github.com/denyherianto/indonesia-geojson-topojson-maps-with-38-provinces), CC BY 4.0, simplified and merged to the 34 provinces in the order data. They are for display, not official boundaries.
+
+The dashboard uses Chart.js 4.4.1 and the Barlow, Courier Prime and DSEG7 fonts (licences in `assets/`). The wood, metal and paper textures were generated for this project.

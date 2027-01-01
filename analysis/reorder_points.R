@@ -70,6 +70,12 @@ final <- final[order(!final$order_now_3d, -final$units_per_day), ]
 
 save_csv(score, "reorder_rule_test")
 save_csv(final, "reorder_points")
+
+# Units sold per day in 2025 for the dashboard simulator; an empty entry is a day that closed with no stock.
+demand <- vapply(all_days[match(final$product_code, products$product_code)], function(x) {
+  d <- x$demand[last_year]; paste(ifelse(is.na(d), "", d), collapse = ";")
+}, character(1))
+save_csv(data.frame(product_name = final$product_name, units = demand), "daily_demand")
 cat("\nProducts with a reorder point:", nrow(final), "\nAt or below it on 2025-12-31:\n")
 print(c("1 day" = sum(final$stock_2025_12_31 <= final$reorder_point_1d), "3 days" = sum(final$order_now_3d),
         "7 days" = sum(final$stock_2025_12_31 <= final$reorder_point_7d)))
