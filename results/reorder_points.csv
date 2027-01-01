@@ -1,0 +1,983 @@
+"product_code","product_name","category","reorder_point_1d","reorder_point_3d","reorder_point_7d","stock_2025_12_31","units_per_day","order_now_3d"
+"OBT2202230011","Zetamol tb 500mg","-",100,230,480,60,49.53,TRUE
+"SW2106001705","Allopurinol 100mg Nova","Generik",110,230,490,110,43.05,TRUE
+"SW2106001884","Glibenclamide 5mg If","Generik",120,300,570,90,31.79,TRUE
+"OBT2309170002","Zemoxil tab","-",80,180,360,111,29.07,TRUE
+"SW2106000018","Alleron","Patent",80,180,390,0,27.47,TRUE
+"SW2106000805","Supertetra","Patent",60,152,323,143,25.78,TRUE
+"SW2106001398","Neo Rheumacyl","OTC",60,150,275,131,24.37,TRUE
+"SW2106001883","Glibenclamide 5mg FM","Generik",90,190,350,10,20.6,TRUE
+"SW2106001971","Methylprednisolone 4mg Dm","Generik",70,150,280,0,19.64,TRUE
+"SW2106000891","Yusimox 500MG Kapl","Patent",70,160,280,150,18.05,TRUE
+"OBT2202230008","Alvita Kaplet ","-",50,110,210,110,16.79,TRUE
+"SW2106000076","Biropyron","Patent",100,120,210,50,14.18,TRUE
+"SW2106000375","Hufagrip Forte","Patent",40,80,150,10,12.63,TRUE
+"OBT2303230001","Ambroxol 30mg tab novell","-",40,80,140,60,11.05,TRUE
+"SW2106001728","Amlodipine 10mg Medicon","Generik",50,100,170,0,10.91,TRUE
+"SW2106001736","Amlodipine 5mg Medicon","Generik",50,120,190,10,10.68,TRUE
+"OBT2202230010","Zengesic Kaplet ","-",30,70,120,0,10.44,TRUE
+"SW2106000495","Licodexon 0,5mg","Patent",30,90,140,70,10.38,TRUE
+"OBT2108150004","Diclofenac Sodium 50mg DM","Generik",40,90,150,70,10.08,TRUE
+"SW2106001984","Methylprednisolone 4mg invion","Generik",40,120,210,0,9.47,TRUE
+"SW2106001788","Atorvastatin 20mg DM","Generik",30,70,120,0,9.34,TRUE
+"OBT2502230004","Bufaca kap","-",30,80,130,40,9.31,TRUE
+"SW2106100093","Mecobalamin 500 Novell","Generik",30,60,130,50,8.71,TRUE
+"OBT2201200006","Pamol tab","-",30,60,130,0,8.47,TRUE
+"SW2106000895","Zendiab tab","Patent",30,60,110,0,7.98,TRUE
+"SW2106002063","Salbutamol 2mg FM","Generik",40,80,150,0,7.42,TRUE
+"SW2106000213","Dextral","Patent",20,50,90,0,6.84,TRUE
+"SW2106000082","Bufabron","Patent",20,40,80,0,5.96,TRUE
+"SW2106000800","Stanza 500mg","Patent",20,50,80,0,5.7,TRUE
+"SW2106000321","Furosemide 40mg Yarindo","Patent",20,60,120,0,5.42,TRUE
+"SW2106000855","Vastigo 6 mg tab","Patent",20,40,70,40,5.29,TRUE
+"SW2106000731","Pronicy","Patent",30,70,100,50,5.26,TRUE
+"SW2106001731","Amlodipine 5mg Bernofarm","Generik",30,100,150,80,5.21,TRUE
+"OBT2111050002","Vitamin B1 50mg Nova","-",30,40,90,0,5.1,TRUE
+"SW2106001696","Acyclovir 400mg Novel","Generik",20,40,90,30,4.63,TRUE
+"SW2106001967","Methylprednisolone 16mg Dm","Generik",20,40,100,40,4.47,TRUE
+"OBT2409090004","Samcofenac 50mg","-",20,40,70,40,4.06,TRUE
+"SW2106000717","Primolut N","Patent",16,40,65,34,3.92,TRUE
+"SW2106000641","Omefulvin 125mg","Patent",20,30,60,0,3.7,TRUE
+"OBT2310290001","Ampicillin tab nova","-",10,50,90,20,3.49,TRUE
+"SW2106000369","Hufadexta-M","Patent",20,40,80,0,3.14,TRUE
+"OBT2110220005","Amlodipine 10mg HJ","-",20,40,60,0,3.13,TRUE
+"SW2106000215","Dexycol 500","Patent",10,50,60,20,2.98,TRUE
+"OBT2109140002","Selvim tb 20mg","-",20,30,50,10,2.94,TRUE
+"SW2106001820","Cefixime 100mg Novel","Generik",20,30,70,30,2.82,TRUE
+"SW2106001396","Natur E White 16s","OTC",12,24,40,23,2.78,TRUE
+"OBT2307120003","Sedares tab","-",10,30,50,30,2.61,TRUE
+"SW2106001216","Hemaviton Stamina Plus","OTC",15,30,40,0,2.32,TRUE
+"OBT2405210001","Lansoprazole promed","-",20,30,40,30,2.31,TRUE
+"SW2106001346","L-bio","OTC",8,17,35,13,2.24,TRUE
+"OBT2112230002","Ciprofloxacin tb 500mg Invion ","-",10,30,50,10,2.12,TRUE
+"SW2106001747","Amoxicillin 500mg Nova","Generik",20,50,80,20,2.11,TRUE
+"SW2106000236","Dumocycline 250mg","Patent",10,20,40,0,1.96,TRUE
+"OBT2110220006","Amlodipine 5mg HJ","-",20,30,60,30,1.95,TRUE
+"SW2106000475","Lameson 4mg","Patent",10,20,34,10,1.91,TRUE
+"SW2106001208","Hansaplast Roll  5m","OTC",8,15,26,7,1.88,TRUE
+"SW2106001782","Asam Mefenamat 500mg Promed","Generik",10,30,70,10,1.84,TRUE
+"OBT2204010005","Cormetison 4mg","-",10,20,40,20,1.78,TRUE
+"SW2106000831","Triamcinolone 4mg DM","Generik",10,30,50,0,1.74,TRUE
+"SW2106000777","Seremig 10mg","Patent",10,20,30,0,1.65,TRUE
+"SW2106000138","Cendo Xitrol 5cc","Patent",4,10,20,3,1.55,TRUE
+"SW2106001365","Madurasa 20ml","OTC",12,24,32,24,1.55,TRUE
+"SW2106000765","Sanmol Syr","Patent",4,9,19,7,1.5,TRUE
+"SW2106000029","Amaryl M 2mg 500mg","Patent",10,30,35,0,1.48,TRUE
+"OBT2212150005","Cefixime 200mg novell","-",10,20,31,10,1.43,TRUE
+"OBT2409090002","Lasal Nebu","-",7,13,28,11,1.41,TRUE
+"SW2106000693","Polacel tb","Patent",10,20,30,10,1.37,TRUE
+"SW2106001390","Natur E Advanced 16s","OTC",5,12,20,8,1.34,TRUE
+"SW2106000329","Gemfibrozil 300mg Phapros","Generik",10,20,40,10,1.32,TRUE
+"SW2106000336","Glucophage 500mg","Patent",10,20,40,10,1.21,TRUE
+"SW2106001262","Ipi Vit C","OTC",3,7,12,6,1.18,TRUE
+"SW2106001415","Obh Combi Plus Dws 100ml Menthol","OTC",3,7,13,5,1.13,TRUE
+"SW2106001400","New Diatab","OTC",4,9,28,8,1.08,TRUE
+"SW2106001047","Combantrin Jeruk 10ml","OTC",3,8,15,8,0.98,TRUE
+"SW2106001759","Antalgin 500mg Bernofarm","Generik",10,20,30,10,0.9,TRUE
+"OBT2108130019","Cendo Cenfresh Minidose","-",5,8,12,0,0.88,TRUE
+"SW2106000965","Betadin 15ml","OTC",3,5,10,1,0.84,TRUE
+"SW2106000632","Obh Itrasal 100ml","Patent",3,6,10,6,0.83,TRUE
+"SW2106001212","Hansaplast 10s Amplop","OTC",3,6,10,6,0.81,TRUE
+"SW2106000802","Sucralfat Syr Combiphar","Patent",2,5,10,4,0.75,TRUE
+"SW2106000150","Cito PK 5gr","Patent",3,6,11,0,0.74,TRUE
+"SW2106000938","Antimo Cair Anak Jeruk","OTC",5,12,25,1,0.74,TRUE
+"SW2106000260","Esemag","Patent",3,6,11,4,0.72,TRUE
+"OBT2108090075","Lipitor 20mg","Patent",5,10,15,10,0.7,TRUE
+"SW2106000910","Zipp Kapsul","Patent",10,10,16,2,0.69,TRUE
+"SW2106001461","Peditox","OTC",3,6,10,6,0.66,TRUE
+"OBT2111240002","Heltiskin Cream 5gr","-",2,5,9,5,0.63,TRUE
+"OBT2210020001","Erdostein 300mg","-",10,10,20,9,0.63,TRUE
+"SW2106001259","Ipi Vit B Complex","OTC",2,5,8,5,0.59,TRUE
+"SW2106001006","Bodrexin Tab","OTC",2,4,7,4,0.54,TRUE
+"SW2106001411","Obh Combi Anak 60ml Straw","OTC",2,5,10,5,0.54,TRUE
+"SW2106000403","Imunos Tab","Patent",4,8,12,8,0.52,TRUE
+"SW2106000885","Vosea Tab","Patent",0,10,20,10,0.52,TRUE
+"OBT2306190002","SGM Eksplor gain optigrow 400gr","-",2,4,8,3,0.51,TRUE
+"SW2106000695","Polident Adhesive 60gr","Patent",2,3,6,1,0.49,TRUE
+"SW2106001046","Cod Liver Oil 50s","OTC",2,4,7,4,0.49,TRUE
+"SW2106001056","Counterpain 15gr","OTC",2,4,6,3,0.47,TRUE
+"OBT2108060004","Cessa Cough Flu RollOn","-",2,4,7,1,0.46,TRUE
+"OBT2109290003","Youvit Multivitamin For Kids Saset ","-",2,4,6,0,0.46,TRUE
+"OBT2112300001","Alkohol 100ml medika","-",2,4,8,0,0.46,TRUE
+"SW2106001590","Tempra Drop 15ml","OTC",2,3,7,3,0.45,TRUE
+"SW2106000037","Antangin Jrg Tablet","Patent",3,5,9,2,0.44,TRUE
+"SW2106001583","Tawon Cc","OTC",2,3,6,1,0.43,TRUE
+"OBT2112020003","Rivanol 100ml medika","-",2,3,7,0,0.42,TRUE
+"SW2106000451","Komix Kid Madu","Patent",3,7,10,5,0.42,TRUE
+"SW2106000573","Mucos Drop","Patent",2,3,6,3,0.42,TRUE
+"OBT2211290001","Getvit vitamin D3 1000 IU","-",2,4,6,1,0.38,TRUE
+"SW2106000727","Prolacta For Baby","Patent",1,10,10,7,0.38,TRUE
+"OBT2206030002","Reco Tm","-",2,3,6,3,0.36,TRUE
+"SW2106000218","Diane Tab","Patent",2,3,5,1,0.36,TRUE
+"SW2106000275","Faktu Supp","Patent",3,5,8,0,0.36,TRUE
+"OBT2311100002","Sriti salep","-",2,4,6,4,0.35,TRUE
+"SW2106001057","Counterpain 30gr","OTC",1,3,5,3,0.35,TRUE
+"OBT2111060002","Lapisiv 100ml syr","-",1,3,4,3,0.33,TRUE
+"SW2106000862","Vesperum Susp 60ml","Patent",1,3,6,3,0.33,TRUE
+"SW2106001472","Plossa Hijau 8ml","OTC",2,3,6,0,0.33,TRUE
+"SW2106002396","Selection Kapas 35gr","Kosmetik",2,3,6,3,0.33,TRUE
+"SW2106000119","Cazetin Drop","Patent",2,3,5,3,0.32,TRUE
+"SW2106000405","Inerson Oint 0.25% 15gr","Patent",2,3,6,3,0.32,TRUE
+"OBT2210200004","Canesten Pro 5gr","-",1,3,5,0,0.31,TRUE
+"OBT2406270002","Ocufresh eye drops","-",1,3,4,3,0.31,TRUE
+"SW2106001369","Medicated Oil 12ml","OTC",2,3,6,2,0.31,TRUE
+"OBT2202210005","Redoxon Jeruk 10s","-",1,3,4,3,0.3,TRUE
+"SW2106001018","Canesten 5gr","OTC",1,3,5,2,0.3,TRUE
+"SW2106001257","Inzana Tab","OTC",2,5,11,0,0.3,TRUE
+"OBT2110010001","Mucos syr 60ml","-",1,3,5,3,0.29,TRUE
+"OBT2206220001","My Baby M Telon Plus 30ml","-",1,2,4,0,0.29,TRUE
+"OBT2406200002","Youvit omega kids","-",1,3,5,2,0.29,TRUE
+"SW2106000060","Berloson n Cream 5gr","Patent",1,3,5,0,0.28,TRUE
+"SW2106001004","Bodrexin flu batuk jrk syr","OTC",1,3,5,2,0.28,TRUE
+"SW2106001277","Kapak 28ml","OTC",1,3,5,2,0.28,TRUE
+"SW2106002332","SGM LLM 400gr","Susu",2,5,9,4,0.28,TRUE
+"OBT2106180001","Alkohol Medika 300 ml ","-",1,4,9,0,0.27,TRUE
+"OBT2407260001","Curcuma plus grow tablet 20s","-",1,3,4,2,0.27,TRUE
+"SW2106001421","Obh Tropica Plus Anak Jeruk 60ml","OTC",1,2,4,2,0.27,TRUE
+"SW2106001544","Sangobion Vitatonik 250ml","OTC",1,3,4,2,0.27,TRUE
+"OBT2409100004","Glycore 10 cream","-",1,2,4,2,0.26,TRUE
+"SW2106002330","SGM LLM 200gr","Susu",2,4,7,4,0.26,TRUE
+"OBT2303160003","Nystatin susp","-",1,3,5,3,0.25,TRUE
+"SW2106000966","Betadin 30ml","OTC",1,3,5,2,0.25,TRUE
+"OBT2111010001","Egoji Gummy Leci","-",1,3,5,0,0.24,TRUE
+"SW2106000054","Benoson N 5gr","Patent",1,3,4,2,0.24,TRUE
+"SW2106000095","Bufect Syr 60ml","Patent",1,2,4,1,0.23,TRUE
+"SW2106001110","Die Da Yao Jing","OTC",1,4,6,3,0.23,TRUE
+"SW2106001397","Nellco Special anak jeruk 55ml","OTC",1,2,4,2,0.23,TRUE
+"OBT2107300001","Hot IN DCL 60gr","-",1,2,4,2,0.22,TRUE
+"SW2106001022","CDR Jeruk 15s","OTC",1,2,5,2,0.22,TRUE
+"SW2106001136","Enzyplex tb 4s","OTC",2,5,6,3,0.22,TRUE
+"SW2106002361","Kelly Cream 15gr","Kosmetik",1,2,3,1,0.22,TRUE
+"SW2106000942","Apialys Drops","OTC",1,2,3,2,0.21,TRUE
+"OBT2109140001","Herborist Minyak Zaitun 75ml","-",1,2,3,2,0.19,TRUE
+"OBT2305110002","Vitabumin 130ml","-",1,2,4,2,0.19,TRUE
+"SW2106000518","Medi-Klin TR Gel 15gr","Patent",1,2,3,2,0.19,TRUE
+"SW2106000818","Thrombophob Gell 20gr","Patent",1,2,3,2,0.19,TRUE
+"SW2106000932","Anakonidin 60ml Chery","OTC",1,2,4,2,0.19,TRUE
+"SW2106000828","Transpulmin BB 10gr","Patent",1,2,5,2,0.18,TRUE
+"SW2106000892","Yusimox Syr 60ml","Patent",1,2,3,1,0.18,TRUE
+"SW2106001471","Pim Tra Kol syr 60ml Cherry","OTC",1,2,4,1,0.18,TRUE
+"OBT2112210002","Alkohol 100ml One med","-",1,2,5,2,0.17,TRUE
+"SW2106000817","Thrombogel 10gr","Patent",1,2,3,0,0.17,TRUE
+"SW2106001178","Gajah Mkp 60ml","OTC",1,2,3,2,0.17,TRUE
+"SW2106001315","Lang Gondopuro 60ml","OTC",1,2,4,2,0.17,TRUE
+"SW2106001407","Obat Batuk Ibu Dan Anak 75ml","OTC",1,2,4,0,0.17,TRUE
+"SW2106001522","Sakatonik Liver 310ml","OTC",1,2,3,1,0.17,TRUE
+"OBT2107190002","Sakatonik syr 100ml","-",1,2,3,2,0.16,TRUE
+"OBT2108090062","Lactulose Syr 60ml","Generik",1,2,3,2,0.16,TRUE
+"OBT2204200002","Salep 24 15gr","-",1,2,4,0,0.16,TRUE
+"OBT2209050001","Mom Uung 30s","-",1,2,3,1,0.16,TRUE
+"OBT2303080001","Starcare adult ALL","-",1,2,3,1,0.16,TRUE
+"SW2106001856","Clobetasol Propionate 0,05%  10gr krim","Generik",1,2,3,2,0.16,TRUE
+"OBT2108190001","Elkana CL Emulsi 120ml","-",1,2,3,0,0.15,TRUE
+"OBT2212130001","Selection Cotton Bud 100pcs","-",1,2,4,2,0.15,TRUE
+"SW2106000127","Cendo Catarlent 15ml","Patent",1,2,3,1,0.15,TRUE
+"SW2106000747","Refaquin Cr 15g","Patent",1,2,3,2,0.15,TRUE
+"SW2106001205","Hansaplast Koyo Panas RI","OTC",1,2,3,1,0.15,TRUE
+"SW2106001312","Lang Balsem 20gr","OTC",1,2,3,2,0.15,TRUE
+"SW2106002397","Selsun Blue 60ml","Kosmetik",1,2,3,2,0.15,TRUE
+"SW2106100009","Antasida Doen syr 60ml Erela","Generik",1,2,3,0,0.15,TRUE
+"OBT2202240001","Betason Cream 5gr","-",1,2,3,0,0.14,TRUE
+"OBT2308110001","Elevit tab","-",1,3,5,0,0.14,TRUE
+"SW2106000865","Vitacid cr 0,025%","Patent",1,2,3,2,0.14,TRUE
+"SW2106001020","Cdr Fortos","OTC",1,2,3,2,0.14,TRUE
+"SW2106001131","Enervon c 30s Botol","OTC",1,2,3,1,0.14,TRUE
+"SW2106001581","Strepsils Original 8s","OTC",1,2,3,0,0.14,TRUE
+"SW2106001688","Zambuk 8gr","OTC",1,2,3,1,0.14,TRUE
+"SW2106002311","SGM 0 6 150gr","Susu",1,2,4,2,0.14,TRUE
+"OBT2109150001","Cuka Apel Tahesta ","-",1,2,3,2,0.13,TRUE
+"OBT2112230004","Selection kapas 50gr","-",1,2,4,2,0.13,TRUE
+"OBT2203040003","Diprosta Cream 5gr","-",1,2,3,2,0.13,TRUE
+"SW2106000163","Comtusi syr Ori & strawbery 60ml","Patent",1,2,3,2,0.13,TRUE
+"SW2106000274","Faktu Oint 20gr","Patent",1,2,2,0,0.13,TRUE
+"SW2106000574","Mupirocin Calcium Cream 5gr","Generik",1,2,3,2,0.13,TRUE
+"SW2106000976","Betadin Salep 5gr","OTC",1,2,2,2,0.13,TRUE
+"SW2106001234","Hot in DCL 30gr","OTC",1,2,3,2,0.13,TRUE
+"SW2106001603","Tjing Tjau Bls 36gr","OTC",1,2,3,2,0.13,TRUE
+"OBT2110060002","Masker Dewasa KF94 10s ALL","-",1,2,3,0,0.12,TRUE
+"OBT2201080001","Lagesil syr 100ml","-",1,2,2,2,0.12,TRUE
+"SW2106000137","Cendo Timol 0.5%","Patent",1,2,3,0,0.12,TRUE
+"SW2106000844","Triocid Syr","Patent",1,2,2,0,0.12,TRUE
+"SW2106001163","Fitkom Strawberry 21 tab","OTC",1,1,3,0,0.12,TRUE
+"SW2106001230","Home Snow 39gr","OTC",1,2,3,2,0.12,TRUE
+"SW2106002294","Entrasol Gold Vanila 170gr","Susu",1,2,3,0,0.12,TRUE
+"OBT2111090001","Caladine Baby Powder 55gr","-",1,1,2,0,0.11,TRUE
+"SW2106000079","Bronchitin Syr 50ml","Patent",1,2,3,2,0.11,TRUE
+"SW2106000181","Daktarin Cream 5gr","Patent",1,1,2,0,0.11,TRUE
+"SW2106000198","Denomix cr 10gr","Patent",1,2,3,2,0.11,TRUE
+"SW2106000834","Triaminic Ekspek 60ml Lemon","Patent",1,1,2,1,0.11,TRUE
+"SW2106000945","Asifit Kaplet","OTC",1,2,3,2,0.11,TRUE
+"SW2106000993","Bisolvon Extra 60ml","OTC",1,2,2,2,0.11,TRUE
+"SW2106001358","Madu TJ Joybee 100ml ORI","OTC",1,1,2,0,0.11,TRUE
+"SW2106001401","Norit","OTC",1,2,3,1,0.11,TRUE
+"SW2106001639","Verile Acne Gell 10gr","OTC",1,2,3,1,0.11,TRUE
+"OBT2107140001","Saridon Extra 10s","-",1,1,3,0,0.1,TRUE
+"OBT2201030002","P-PRED Minidose Strip ","-",1,1,2,0,0.1,TRUE
+"OBT2206170002","Flutamol syr 60ml","-",1,1,2,0,0.1,TRUE
+"SW2106000280","Farsifen Syr 60ml","Patent",1,1,2,1,0.1,TRUE
+"SW2106001063","Curcuma Plus Fruit Vege Jeruk 100ml","OTC",1,1,2,0,0.1,TRUE
+"SW2106001612","Tonikum Bayer 100ml","OTC",1,2,2,0,0.1,TRUE
+"OBT2110140001","Bepanthen Baby Oint 10gr","-",1,1,3,0,0.09,TRUE
+"SW2106001067","Curcuma Grow Jeruk 200ml","OTC",1,1,2,1,0.09,TRUE
+"OBT2202210001","Redoxon Fortimun 10s","-",1,2,4,1,0.08,TRUE
+"SW2106000987","Biolysin Kids Tab Blackcurrant","OTC",1,1,2,1,0.08,TRUE
+"SW2106000989","Biolysin Kids Tab Strawberry","OTC",1,1,2,1,0.08,TRUE
+"SW2106001162","Fitkom Jeruk 21 tab","OTC",1,1,2,0,0.08,TRUE
+"SW2106001260","Ipi Vit B1","OTC",1,1,2,1,0.08,TRUE
+"OBT2108100001","Oviskin Cream tube 10gr","-",1,1,2,0,0.07,TRUE
+"SW2106000055","Benzolac 2,5 5gr","Patent",1,1,2,0,0.07,TRUE
+"SW2106001025","Cerebrofort Gold 100ml Straw","OTC",1,1,2,1,0.07,TRUE
+"SW2106001087","Dettol Cair 95ml","OTC",1,1,2,0,0.07,TRUE
+"SW2106001613","Tonikum Bayer 330ml","OTC",1,1,2,0,0.07,TRUE
+"OBT2201260004","FreshCare Press Relax ALL","-",1,1,2,0,0.06,TRUE
+"SW2106002661","Tilung Syr 60ml konsi","Herbal",1,1,2,0,0.06,TRUE
+"SW2106000212","Dexteem Plus","Patent",290,550,1060,1550,97.84,FALSE
+"SW2106001965","Metformin 500mg HJ","Generik",180,390,760,560,74.93,FALSE
+"OBT2109130001","Dexa 0,5 Harsen","Patent",140,340,690,350,74.14,FALSE
+"SW2106000809","Teamic 500mg","Patent",120,300,630,2390,66.02,FALSE
+"OBT2505250001","Demacolin strip","-",110,280,540,450,56.06,FALSE
+"SW2106000846","Triomin E","Patent",100,230,490,1990,52.88,FALSE
+"SW2106001745","Amoxicillin 500mg HJ","Generik",100,260,530,569,49.1,FALSE
+"SW2106000302","Flazen 50","Patent",100,260,505,1913,48.83,FALSE
+"SW2106000880","Voltadex 50mg","Patent",110,240,490,470,48.19,FALSE
+"SW2106000812","Teosal","Patent",210,330,620,399,44.99,FALSE
+"OBT2208110007","Progesic kaplet","-",80,200,440,2830,38.82,FALSE
+"OBT2108140002","Paratusin Tab","Patent",80,200,410,380,38.68,FALSE
+"OBT2202230009","Zelona tb 50mg","-",80,180,400,269,35.96,FALSE
+"SW2106000207","Dexa 0,75 Harsen","Patent",100,220,420,581,35.86,FALSE
+"SW2106001777","Asam Mefenamat 500mg HJ","Generik",100,210,370,220,33.37,FALSE
+"SW2106000090","Bufamoxy 500","Patent",70,175,375,1703,32.04,FALSE
+"SW2106002076","Simvastatin 10mg Dm","Generik",80,190,390,400,31.34,FALSE
+"OBT2209160001","Zentamin","-",60,150,310,2029,29.85,FALSE
+"SW2106000750","Renadinac","Patent",70,160,310,230,29.4,FALSE
+"SW2106001729","Amlodipine 10mg Novel","Generik",90,180,370,200,28.55,FALSE
+"SW2106000902","Zentra tab","Patent",70,160,340,945,28.53,FALSE
+"SW2106000059","Berea tb","Patent",60,140,320,520,28.36,FALSE
+"SW2106002050","Piroxicam 20mg Nova","Generik",70,160,310,203,28.11,FALSE
+"SW2106001541","Sangobion Cap 10s","OTC",60,140,298,565,27.92,FALSE
+"SW2106000182","Danason","Patent",70,160,310,360,27.14,FALSE
+"SW2106000022","Alofar 100mg","Patent",70,160,330,310,26.88,FALSE
+"SW2106001737","Amlodipine 5mg Novell","Generik",80,170,320,210,26.08,FALSE
+"SW2106002001","Omeprazole 20mg Novell","Generik",80,180,360,230,26.01,FALSE
+"SW2106000310","Flutamol Strip","Patent",60,150,300,329,25.78,FALSE
+"OBT2502230003","Dexicorta 0,5 tab","-",70,140,290,449,25.67,FALSE
+"SW2106000113","Carmeson 4mg","Patent",60,140,270,210,25.44,FALSE
+"SW2106000749","Renabetic","Patent",100,180,360,450,25.1,FALSE
+"SW2106001829","Cetirizine 10mg Novel","Generik",70,150,310,180,25.04,FALSE
+"SW2106000390","Ifidex 0,5mg Kaleng","Patent",100,230,411,1432,23.81,FALSE
+"SW2106002021","Paracetamol 500mg Mersi","Generik",80,170,320,620,23.43,FALSE
+"OBT2311030001","Vitazen","-",60,140,270,2660,22.93,FALSE
+"SW2106001606","Tolak Angin Cair Dws","OTC",58,128,264,3027,22.78,FALSE
+"SW2106001936","Ketoconazole 200mg Dm","Generik",60,130,260,150,20.85,FALSE
+"OBT2501130002","Fametson 4","-",50,116,240,1751,20.3,FALSE
+"SW2106000497","Licokalk","Patent",100,150,250,220,19.84,FALSE
+"SW2106000596","Neuralgin Rx","Patent",50,110,220,455,19.81,FALSE
+"SW2106000587","Diclofenac Sodium 50mg Novell","Generik",60,140,290,250,19.36,FALSE
+"SW2106001723","Aminophylin Tab Cc","Generik",100,148,280,274,18.51,FALSE
+"SW2106000419","Kalmethasone","Patent",60,120,220,390,18.5,FALSE
+"SW2106000034","Anastan F","Patent",60,140,240,230,18.47,FALSE
+"SW2106000407","Inflason","Patent",60,110,220,230,18.12,FALSE
+"SW2106000814","Terra F","Patent",50,110,210,330,17.62,FALSE
+"SW2106001210","Hansaplast Standar 100s","OTC",110,220,386,362,17.36,FALSE
+"SW2106002061","Ranitidin 150mg HJ","Generik",50,110,220,430,17.29,FALSE
+"SW2106001823","Cetirizine 10mg Dexa","Generik",60,120,240,160,16.93,FALSE
+"SW2106000346","Grantusif","Patent",50,120,240,390,16.67,FALSE
+"SW2106001920","Ibuprofen 400mg Nova","Generik",50,120,230,200,16.66,FALSE
+"SW2106002080","Simvastatin 20mg Berno","Generik",40,100,190,230,16.37,FALSE
+"SW2106001803","Captopril 25mg Dm","Generik",60,130,300,320,16.13,FALSE
+"SW2106001770","Antasida doen strip","Generik",50,100,200,380,16.05,FALSE
+"SW2106000084","Bufacardo 5mg","Patent",50,100,190,910,15.86,FALSE
+"SW2106000085","Bufacaryl","Patent",80,130,220,710,15.72,FALSE
+"SW2106000385","Hufanoxil 500mg","Patent",100,130,250,179,15.21,FALSE
+"SW2106000598","Neurobion Forte","Patent",40,90,172,265,14.94,FALSE
+"SW2106001975","Methylprednisolone 4mg Novel","Generik",50,110,210,180,14.64,FALSE
+"SW2106001149","Fg Troches","OTC",40,90,164,345,14.04,FALSE
+"SW2106000093","Bufaramin","Patent",40,130,290,1990,13.84,FALSE
+"SW2106000551","Miracloven 50mg","Patent",40,90,180,280,13.4,FALSE
+"SW2106001997","Omeprazole 20mg Eta","Generik",50,120,210,160,13.34,FALSE
+"SW2106000083","Bufacardo 10mg","Patent",40,80,150,1080,12.9,FALSE
+"SW2106000288","Fenamin","Patent",40,80,170,230,12.71,FALSE
+"SW2106000508","Lopamid","Patent",40,100,190,149,12.55,FALSE
+"SW2106000392","Ifison 5mg","Patent",100,173,320,802,12.53,FALSE
+"SW2106002036","Pirocam 20","Generik",40,100,180,180,12.12,FALSE
+"SW2106000211","Dextamine Tab","Patent",35,70,133,228,11.62,FALSE
+"SW2106100096","Alpara","Patent",40,70,140,390,11.59,FALSE
+"OBT2202230006","Zencom-E Kapsul","-",40,70,140,250,11.56,FALSE
+"SW2106002016","Paracetamol 500mg Loz DEF","Generik",34,200,316,532,11.39,FALSE
+"SW2106000555","Mirasic 500","Patent",40,170,240,250,11.15,FALSE
+"SW2106000173","CTM IFI","Patent",100,110,220,369,11.12,FALSE
+"SW2106000525","Meloxicam 15 Novel","Patent",40,70,140,150,10.63,FALSE
+"OBT2108090054","Erphaflam Tab","-",40,70,150,160,10.48,FALSE
+"SW2106000228","Dramamine 50mg","Patent",35,77,154,101,10.37,FALSE
+"SW2106000868","Vitamin B Complek","Patent",40,70,130,100,10.2,FALSE
+"SW2106000493","Lerzin tab","Patent",40,80,150,180,10.17,FALSE
+"SW2106000886","Wiros","Patent",40,100,160,180,10.08,FALSE
+"SW2106001893","Glimepiride 2mg Dm","Generik",40,70,130,220,9.92,FALSE
+"OBT2307090001","Defalgin antalgin los","-",100,133,243,283,9.82,FALSE
+"SW2106000111","Cargesic 500","Patent",100,100,200,300,9.81,FALSE
+"SW2106001708","Allopurinol 300mg FM/Nova","Generik",40,70,120,130,9.59,FALSE
+"SW2106000118","Caviplex","Patent",30,70,120,290,9.51,FALSE
+"SW2106001080","Degirol ","OTC",30,60,120,129,9.46,FALSE
+"SW2106000305","Flucadex Tab","Patent",30,60,120,340,9.45,FALSE
+"SW2106000381","Hufamag Plus Tab","Patent",40,80,140,270,8.99,FALSE
+"SW2106000521","Mefinal 500mg","Patent",30,100,150,130,8.96,FALSE
+"SW2106000384","Hufaneuron","Patent",30,70,120,270,8.79,FALSE
+"SW2106000823","Tifestan Forte","Patent",40,70,130,170,8.66,FALSE
+"SW2106002074","Salbutamol 4mg Yarindo","Generik",50,100,180,140,8.62,FALSE
+"SW2106000343","Grafalin 4","Patent",50,100,200,200,8.46,FALSE
+"SW2106000537","Meloxicam 7.5mg Novel","Patent",30,60,120,150,8.44,FALSE
+"OBT2203060001","Scofa tab","Patent",25,57,120,522,8.18,FALSE
+"SW2106000704","Polysilane Tab 8s","Patent",32,64,112,136,8.15,FALSE
+"SW2106000913","Zoralin Tab","Patent",30,55,105,325,8.14,FALSE
+"SW2106000577","Mycoral Tab 200mg","Patent",26,61,101,114,8.04,FALSE
+"SW2106001908","Guaifenesin 100mg Trifa","Generik",30,70,140,320,7.99,FALSE
+"SW2106000640","Omedrinat","Patent",30,60,100,70,7.92,FALSE
+"SW2106000845","Triocid Tab","Patent",30,50,110,430,7.92,FALSE
+"OBT2202280001","Methylprednisolone 8mg Novell","-",30,70,130,180,7.77,FALSE
+"OBT2409130001","Histigo tab","-",30,50,90,60,7.7,FALSE
+"SW2106001253","ImBoost tab Amplop","OTC",24,50,98,70,7.67,FALSE
+"SW2106002078","Simvastatin 10mg Novel","Generik",30,70,130,160,7.62,FALSE
+"SW2106000114","Carmeson 8 mg","Patent",30,50,100,140,7.59,FALSE
+"SW2106000233","Dulcolax 10s","Patent",30,50,110,140,7.59,FALSE
+"OBT2503020006","Zencet tab","-",25,50,103,504,7.51,FALSE
+"SW2106000373","Hufagrip paracetamol tab","Patent",30,60,100,259,7.48,FALSE
+"SW2106000116","Cataflam 50mg","Patent",20,47,87,69,7.46,FALSE
+"SW2106000899","Zenti","Patent",30,50,110,1065,7.44,FALSE
+"SW2106000797","Spironolactone 25mg DM","Generik",30,70,120,120,7.4,FALSE
+"SW2106000600","Neurodex","Patent",30,60,110,90,7.37,FALSE
+"SW2106001898","Glimepiride 4mg DM","Generik",30,70,130,90,7.32,FALSE
+"SW2106000338","Glucovance 250mg 1,25mg","Patent",30,60,105,101,7.21,FALSE
+"OBT2208310001","Acetylcysteine 200mg novell","Generik",20,70,120,220,7.15,FALSE
+"SW2106000597","Neurobion","Patent",30,50,90,130,7.15,FALSE
+"SW2106000308","Flumin Tab","Patent",30,50,100,720,7.12,FALSE
+"SW2106000102","Calcimega Kaps","Patent",30,50,100,230,6.94,FALSE
+"OBT2201300004","Lansoprazole 30mg Novell ","-",30,60,100,140,6.86,FALSE
+"SW2106000208","Dexanta","Patent",30,50,100,190,6.83,FALSE
+"SW2106000707","Ponstan 500mg","Patent",22,73,140,123,6.82,FALSE
+"SW2106000347","Grathason","Patent",30,60,100,370,6.79,FALSE
+"SW2106000647","Orphen","Patent",30,60,110,230,6.74,FALSE
+"SW2106000312","Folavit 400mg","Patent",30,60,100,90,6.68,FALSE
+"OBT2112150004","Lapisiv  T tablet","-",20,50,90,130,6.56,FALSE
+"OBT2201210002","Kaditic tb 50mg ","-",30,50,90,180,6.55,FALSE
+"SW2106000318","Furosemide 40mg FM","Generik",20,70,120,200,6.38,FALSE
+"SW2106001534","Salonpas hijau Super 10x2","OTC",33,41,74,82,6.34,FALSE
+"SW2106001986","Methylprednisolone 8mg tb invion","Generik",30,60,120,140,6.24,FALSE
+"SW2106001798","Candesartan 8mg DM","Generik",30,60,100,80,6.22,FALSE
+"SW2106001888","Glimepiride 1mg Dm","Generik",30,60,110,90,6.21,FALSE
+"SW2106001730","Amlodipine 10mg Promed","Generik",30,70,130,110,6.11,FALSE
+"OBT2110230005","Salbutamol 4mg IFI","-",40,80,180,170,6.03,FALSE
+"SW2106000560","Molacort 0,75","Patent",20,40,90,130,5.97,FALSE
+"SW2106001903","Glucosamine MPL 500mg Medikon","Generik",20,40,80,110,5.95,FALSE
+"SW2106001979","Methylprednisolone 8mg Dm","Generik",30,70,120,200,5.95,FALSE
+"OBT2503020001","Omegzole tab","-",20,40,90,60,5.81,FALSE
+"SW2106001926","Isosorbide Dinitrate 5mg Yarindo","Generik",30,70,110,160,5.79,FALSE
+"SW2106000341","Grafachlor","Patent",30,60,110,210,5.75,FALSE
+"SW2106000348","Gratheos 50 100s","Patent",20,50,80,120,5.73,FALSE
+"SW2106100016","Omeprazole 20mg Nova","Generik",40,90,180,120,5.7,FALSE
+"SW2106002068","Salbutamol 2mg Yarindo","Generik",30,60,110,140,5.63,FALSE
+"SW2106000263","Etabion Caps","Patent",20,50,90,110,5.53,FALSE
+"SW2106000545","Mexon Tab","Patent",20,50,90,200,5.48,FALSE
+"SW2106000042","Aspilets 100mg","Patent",30,50,100,150,5.42,FALSE
+"OBT2309240002","Omeric 100mg","-",20,50,100,390,5.21,FALSE
+"SW2106002041","Piroxicam 10mg Nova","Generik",20,50,90,510,5.21,FALSE
+"SW2106000303","Fluanza","Patent",20,40,70,170,5.14,FALSE
+"SW2106001786","Asam Traneksamat 500mg Berno","Generik",20,50,70,190,5.02,FALSE
+"SW2106000897","Zeniflox 500","Patent",18,42,76,737,5.01,FALSE
+"SW2106001815","Cefadroxil 500mg Invion","Generik",20,40,80,70,4.9,FALSE
+"SW2106000342","Grafadon","Patent",20,40,80,200,4.88,FALSE
+"SW2106000080","Bronex","Patent",20,40,80,90,4.87,FALSE
+"SW2106000344","Grafazole","Patent",20,40,70,170,4.79,FALSE
+"SW2106001709","Allopurinol 300mg HJ&SLF","Generik",20,50,91,260,4.74,FALSE
+"SW2106000581","Nacl Infus 500ml","Patent",13,30,59,53,4.68,FALSE
+"OBT2408280003","Rhinos SR tablet","-",16,32,58,67,4.57,FALSE
+"SW2106001897","Glimepiride 3mg Dm","Generik",30,50,70,160,4.55,FALSE
+"SW2106001797","Candesartan 16mg Dexa","Generik",30,50,80,450,4.52,FALSE
+"SW2106001947","Lansoprazole 30mg Bernofarm","Generik",20,40,80,170,4.47,FALSE
+"SW2106000981","Bintang 7 Puyer 16","OTC",17,34,61,110,4.44,FALSE
+"SW2106000169","Cortidex 0.5 mg","Patent",20,40,60,120,4.42,FALSE
+"SW2106000554","Miraflox 500mg","Patent",20,30,60,140,4.41,FALSE
+"SW2106001799","Captopril 12,5mg Dm","Generik",20,40,130,150,4.41,FALSE
+"OBT2303260002","Prosix 10mg novell","-",20,70,170,150,4.36,FALSE
+"SW2106000821","Tiafen 400mg","Patent",20,40,60,330,4.27,FALSE
+"SW2106000507","Livron B Plex","Patent",20,50,70,70,4.24,FALSE
+"SW2106000185","Dapyrin Tab","Patent",20,50,80,60,4.14,FALSE
+"SW2106000604","Neurosanbe Plus Caplet","Patent",20,40,60,150,4.13,FALSE
+"SW2106001724","Amlodipine 10mg Berno","Generik",20,50,100,200,4.08,FALSE
+"SW2106000406","Infalgin","Patent",20,40,70,330,4.05,FALSE
+"OBT2311240001","Vip Albumin","-",30,40,70,60,4.03,FALSE
+"SW2106000328","Gastulen","Patent",20,40,70,690,3.97,FALSE
+"SW2106000794","Spasminal","Patent",20,40,70,80,3.93,FALSE
+"SW2106001480","Promag","OTC",10,22,57,35,3.93,FALSE
+"OBT2201180003","Triamcinolone tb 4mg Novell","-",20,30,60,140,3.92,FALSE
+"SW2106000879","Vitromega Kapsul","Patent",20,40,70,130,3.92,FALSE
+"SW2106001993","Metronidazole 500mg Nova","Generik",20,30,60,180,3.92,FALSE
+"SW2106000023","Alofar 300mg","Patent",20,40,60,240,3.89,FALSE
+"OBT2204200001","SP Troches melon-strw","-",24,36,72,48,3.88,FALSE
+"SW2106000222","Dionicol","Patent",20,40,70,120,3.86,FALSE
+"OBT2202280002","Diclofenac Potassium 50mg Novell","-",20,30,60,40,3.84,FALSE
+"SW2106000225","Dolo Neurobion","Patent",20,31,63,139,3.78,FALSE
+"OBT2306180001","Eperison novell","-",20,30,60,150,3.75,FALSE
+"OBT2401090001","Prove D3 1000 IU","-",20,40,60,50,3.74,FALSE
+"SW2106000284","Fasidol Tab","Patent",20,40,70,130,3.73,FALSE
+"SW2106000697","Polycrol Forte","Patent",20,40,70,110,3.73,FALSE
+"OBT2108200099","Lokev 20mg  ","-",20,40,60,50,3.66,FALSE
+"SW2106100017","Glucodex","Patent",20,40,60,100,3.59,FALSE
+"SW2106000100","Calcifar","Patent",20,40,60,300,3.57,FALSE
+"SW2106000858","Venaron 10s","Patent",15,30,56,76,3.54,FALSE
+"SW2106000477","Lanadexon 0,5mg","Patent",20,40,60,270,3.47,FALSE
+"OBT2112030001","Cal-95 Kap","-",12,30,48,36,3.44,FALSE
+"SW2106001456","Paramex","OTC",9,21,43,47,3.39,FALSE
+"OBT2108050001","Caviplek  tb CDEZ","-",20,30,60,120,3.36,FALSE
+"SW2106000216","Dexymox Forte","Patent",20,30,60,130,3.36,FALSE
+"SW2106001807","Captopril 50mg Dm","Generik",20,50,90,260,3.34,FALSE
+"OBT2309240003","Omeric 300mg","-",20,30,60,140,3.32,FALSE
+"SW2106001787","Atorvastatin 10mg DM","Generik",20,60,110,130,3.32,FALSE
+"SW2106001725","Amlodipine 10mg Dexa","Generik",20,50,100,200,3.28,FALSE
+"SW2106000383","Hufamycetin Tab","Patent",20,40,50,250,3.23,FALSE
+"SW2106001859","Clopidogrel 75mg DM","Generik",20,40,70,110,3.22,FALSE
+"OBT2109230009","Paranervion Kapsul ","-",20,30,60,110,3.21,FALSE
+"SW2106000062","Betahistine 6mg DM","Generik",20,30,60,60,3.19,FALSE
+"OBT2108130010","Diclofenac Potassium50mg HJ","Generik",20,40,60,80,3.15,FALSE
+"SW2106000997","Bodrex","OTC",8,18,35,35,3.15,FALSE
+"OBT2108240004","Carbidu 0,75mg","-",20,50,90,400,3.1,FALSE
+"SW2106000107","Calortusin Tab","Patent",20,30,50,400,3.07,FALSE
+"SW2106000109","Carbidu 0,5mg","Patent",20,40,70,80,3.04,FALSE
+"SW2106001791","Bisoprolol 5 mg novell","Generik",10,70,120,80,3.04,FALSE
+"OBT2201140001","Farsifen tb 400mg","-",10,40,70,120,2.98,FALSE
+"SW2106001604","Tolak Angin Anak","OTC",13,26,49,35,2.91,FALSE
+"SW2106000730","Promavit","Patent",20,30,50,55,2.9,FALSE
+"SW2106001854","Clindamycin 300mg Novel","Generik",20,30,60,110,2.9,FALSE
+"SW2106001624","Ultraflu","OTC",8,18,33,55,2.88,FALSE
+"SW2106000278","Farmoten 25","Patent",20,40,70,80,2.78,FALSE
+"SW2106001248","ImBoost Force tab 30s","OTC",12,30,51,35,2.78,FALSE
+"SW2106000039","Ardium tb 500mg","Patent",15,21,38,56,2.68,FALSE
+"SW2106000609","Nifedipin 10mg Dm","Generik",20,30,50,60,2.68,FALSE
+"SW2106001661","Vitacimin","OTC",10,22,39,69,2.68,FALSE
+"SW2106001901","Glucosamine 250mg Hexpharm","Generik",10,30,50,40,2.62,FALSE
+"SW2106001960","Loratadine 10mg Novel","Generik",10,30,60,40,2.61,FALSE
+"OBT2202090001","Jarum Insulin 4mm","-",10,23,38,64,2.55,FALSE
+"OBT2202210010","Bisoprolol 2.5mg Dexa","-",20,30,50,50,2.53,FALSE
+"SW2106000291","Fenofibrate 300mg DM","Generik",10,30,42,60,2.52,FALSE
+"SW2106001843","Ciprofloxacin 500mg Nova","Generik",10,30,80,100,2.47,FALSE
+"SW2106000961","Becom-C 100 s","OTC",10,20,50,100,2.44,FALSE
+"OBT2108190005","Selvim Kap 10mg","-",10,30,50,80,2.41,FALSE
+"SW2106000221","Dicom","Patent",20,30,80,50,2.41,FALSE
+"SW2106001435","Oskadon","OTC",8,16,31,31,2.39,FALSE
+"SW2106000088","Bufadol 650 kaps","Patent",6,13,28,248,2.38,FALSE
+"SW2106000643","Omepros 30s","Patent",30,32,60,41,2.33,FALSE
+"SW2106002057","Ramipril 5mg Novell","Generik",20,30,50,60,2.33,FALSE
+"SW2106000421","Kalnex","Patent",20,26,40,90,2.3,FALSE
+"SW2106001839","Cimetidine 200mg Nova","Generik",10,20,40,300,2.3,FALSE
+"OBT2207080003","Atorvastatin 20mg novel","-",20,30,50,100,2.28,FALSE
+"SW2106000602","Neuropyron V","Patent",10,20,50,290,2.25,FALSE
+"SW2106001902","Glucosamine 250mg Medikon","Generik",10,20,50,210,2.25,FALSE
+"SW2106000719","Primperan tab","Patent",10,40,50,65,2.22,FALSE
+"SW2106001329","Lang Kp 60ml","OTC",5,12,25,35,2.22,FALSE
+"SW2106000011","Albusmin kap 30s","Patent",10,23,40,42,2.21,FALSE
+"SW2106000377","Hufagripp Flu 60ml","Patent",5,13,23,22,2.18,FALSE
+"SW2106001638","Vegeta Herbal","OTC",12,21,36,28,2.18,FALSE
+"SW2106000766","Sanmol Tablet 4s","Patent",7,16,28,20,2.16,FALSE
+"SW2106002033","Piracetam 800mg Berno","Generik",10,30,50,100,2.16,FALSE
+"SW2106001907","Griseofulvin 500mg Darya","Generik",20,20,40,50,2.14,FALSE
+"SW2106000852","Urotractin","Patent",10,19,30,35,2.11,FALSE
+"OBT2108070001","Alba Pastiles","-",5,11,23,42,2.1,FALSE
+"SW2106000547","Miconazole Cream Kf","Patent",6,16,28,17,2.1,FALSE
+"OBT2108180003","Becom-Zet kaplet ","-",10,20,40,100,2.08,FALSE
+"SW2106000335","Gliquidone 30mg","Patent",10,40,60,110,2.07,FALSE
+"SW2106001683","Xon Ce","OTC",8,16,35,36,2.07,FALSE
+"OBT2108150007","Gabapentin 300mg Novell","Generik",10,20,36,89,2.05,FALSE
+"OBT2305030001","Coklat praline","-",6,13,24,47,2.04,FALSE
+"SW2106001328","Lang Kp 30ml","OTC",5,11,23,19,2.04,FALSE
+"SW2106001399","Neozep Forte","OTC",7,14,29,39,2.04,FALSE
+"SW2106001466","Permen MIX ALL","OTC",6,17,36,51,1.96,FALSE
+"SW2106000101","Calcifar Plus tb","Patent",20,30,50,100,1.95,FALSE
+"SW2106000389","Hufralgin tab","Patent",10,30,50,180,1.95,FALSE
+"SW2106001862","Digoxin 0.25mg Yarindo","Generik",10,30,50,80,1.95,FALSE
+"OBT2301170001","Gabapentin 100mg dexa","-",10,20,35,60,1.93,FALSE
+"SW2106001199","Hansaplast Jumbo","OTC",10,28,58,149,1.92,FALSE
+"OBT2203090002","Dexketoprofen 25mg novel","-",10,20,40,50,1.88,FALSE
+"OBT2202220001","Antiza Kapsul","-",10,20,40,190,1.86,FALSE
+"SW2106000511","Mantino tb 50mg","Patent",10,20,40,330,1.86,FALSE
+"SW2106000883","Voltaren 50mg Tab","Patent",10,16,34,55,1.86,FALSE
+"SW2106001009","Bye bye Fever Anak","OTC",5,13,24,27,1.86,FALSE
+"SW2106000914","Zyloric 100mg","Patent",10,20,30,101,1.85,FALSE
+"SW2106001878","Flunarizine 5mg Nulab 40s","Generik",10,20,40,39,1.85,FALSE
+"SW2106000715","Primavon","Patent",10,20,40,190,1.84,FALSE
+"SW2106100010","Eperisone Hydrochloride Medikon","Generik",10,20,40,40,1.84,FALSE
+"SW2106000078","Bravoderm N cream 5gr","Patent",4,10,21,51,1.82,FALSE
+"SW2106001169","Freshcare Hot","OTC",5,11,22,19,1.82,FALSE
+"SW2106000471","Lacto B","Patent",7,14,26,35,1.81,FALSE
+"SW2106000543","Mertigo","Patent",10,20,32,70,1.81,FALSE
+"SW2106001254","Insto 7.5ml","OTC",4,10,21,11,1.81,FALSE
+"SW2106000400","Imodium","Patent",8,14,29,102,1.77,FALSE
+"SW2106000036","Antangin Jrg Cair","Patent",12,19,33,48,1.75,FALSE
+"SW2106001668","Waisan","OTC",12,24,36,118,1.75,FALSE
+"SW2106001850","Clindamycin 150mg Novel","Generik",10,20,40,40,1.74,FALSE
+"SW2106000410","Intunal Forte","Patent",6,13,23,35,1.73,FALSE
+"SW2106000455","Komix Obh 7ml","Patent",7,17,34,40,1.73,FALSE
+"OBT2108310002","Plantacid Forte tb ","-",10,20,30,50,1.71,FALSE
+"SW2106001010","Bye bye Fever Baby","OTC",7,14,25,40,1.71,FALSE
+"SW2106000370","Hufadine Tab","Patent",20,20,40,80,1.7,FALSE
+"SW2106001078","Decolgen","OTC",5,11,20,32,1.68,FALSE
+"SW2106000558","Miratadin Tab 10mg","Patent",10,20,30,360,1.67,FALSE
+"SW2106000584","Napacin","Patent",10,16,23,18,1.64,FALSE
+"SW2106000603","Neurosanbe","Patent",10,20,30,100,1.62,FALSE
+"OBT2108010002","Lapifed tb ","-",10,20,30,99,1.59,FALSE
+"OBT2108230053","Gastrucid tb ","-",10,20,40,60,1.59,FALSE
+"OBT2112190001","Labumin Kapsul 500mg","-",10,20,30,30,1.59,FALSE
+"SW2106000666","Papaverin 40mg Nova","Patent",10,20,30,80,1.59,FALSE
+"OBT2401210001","Meprothion 500mg","-",10,20,30,80,1.53,FALSE
+"SW2106000512","Matovit","Patent",10,18,30,52,1.52,FALSE
+"OBT2203080001","Glucovance 500mg 5mg","-",15,20,35,114,1.48,FALSE
+"SW2106000937","Andalan Pil Kb","OTC",4,8,19,35,1.47,FALSE
+"SW2106100033","Enervon C 4s","OTC",5,9,17,18,1.47,FALSE
+"SW2106001144","Eyevit tb 6s","OTC",6,12,24,18,1.45,FALSE
+"SW2106000164","Concor 2,5mg","Patent",10,30,40,93,1.44,FALSE
+"SW2106000469","L Salep B","Patent",4,9,15,16,1.44,FALSE
+"SW2106001326","Lang Kp 15ml","OTC",4,14,24,27,1.44,FALSE
+"OBT2112070001","Infus Set Dewasa Onemed","-",6,13,18,35,1.4,FALSE
+"OBT2201170006","Colchicine tb 0,5mg Novell","-",10,20,30,34,1.39,FALSE
+"SW2106000339","Glucovance 500mg 2,5mg","Patent",15,22,38,95,1.39,FALSE
+"SW2106000998","Bodrex Extra","OTC",5,10,19,31,1.38,FALSE
+"SW2106000505","Lisinopril Dihydrate tb 5mg Novel","Generik",10,20,30,90,1.37,FALSE
+"SW2106001377","Mixagrip Flu Batuk","OTC",4,8,16,32,1.35,FALSE
+"OBT2108150008","Fenofibrate 100mg DM","Generik",10,20,40,50,1.34,FALSE
+"SW2106000772","Scopma Plus","Patent",10,20,20,190,1.34,FALSE
+"OBT2111020004","Zyloric 300mg","-",10,14,27,62,1.33,FALSE
+"SW2106000708","Postinor","Patent",3,8,15,12,1.33,FALSE
+"SW2106000926","Adem Sari Sak","OTC",6,13,23,23,1.33,FALSE
+"OBT2207250007","Orlistat 120mg novell","-",10,20,40,30,1.31,FALSE
+"SW2106000940","Antimo Tablet","OTC",4,9,19,19,1.31,FALSE
+"SW2106001079","Decolsin Kapsul","OTC",5,11,18,20,1.3,FALSE
+"SW2106000250","Eprinoc tablet","Patent",10,15,30,41,1.28,FALSE
+"SW2106001906","Griseofulvin 125mg Nova","Generik",10,20,30,220,1.26,FALSE
+"SW2106000548","Microgynon","Patent",3,7,13,28,1.24,FALSE
+"OBT2108020002","RL Infus WID 500 ml","-",5,12,22,30,1.22,FALSE
+"OBT2108090060","Citicoline MPL 500 Medikon ","-",10,20,27,25,1.21,FALSE
+"SW2106000270","Etamox 500","Patent",10,20,30,140,1.21,FALSE
+"SW2106100028","Superhoid","Patent",6,12,18,23,1.21,FALSE
+"SW2106001213","Hemaviton Action","OTC",10,15,25,120,1.18,FALSE
+"SW2106000687","Pikang suang","Patent",4,11,18,24,1.17,FALSE
+"SW2106001510","Rohto Cool 7ml","OTC",3,8,14,18,1.17,FALSE
+"SW2106000857","Venaron HD","Patent",10,14,26,277,1.13,FALSE
+"SW2106000931","Anacetin Syr 60ml Jeruk","OTC",3,7,13,33,1.13,FALSE
+"OBT2107010003","Betamethasone 5 gr FM","-",4,8,15,13,1.12,FALSE
+"OBT2109150002","Jarum Insulin Unifine 5mm","-",10,15,25,55,1.12,FALSE
+"OBT2411200003","Villius sachet","-",6,11,19,22,1.11,FALSE
+"SW2106000376","Hufagripp Bp kering 60ml","Patent",3,8,15,15,1.11,FALSE
+"OBT2410020001","Freshcare Hot 20ml","-",3,7,15,34,1.1,FALSE
+"OBT2111240006","Nacl Infus 100ml","-",7,11,18,20,1.09,FALSE
+"SW2106000516","Mediamer B6","Patent",10,12,30,53,1.08,FALSE
+"SW2106001482","Promag Gazero Herbal","OTC",6,12,21,25,1.08,FALSE
+"OBT2108090066","Omegesic tb","Patent",10,10,30,100,1.04,FALSE
+"OBT2301130001","Incidal 4s","-",3,7,12,13,1.04,FALSE
+"OBT2211280001","Le Minerale 600ml","-",3,7,12,16,1.03,FALSE
+"SW2106000939","Antimo Cair Anak Strawberry","OTC",6,14,29,52,1.03,FALSE
+"SW2106001610","Tolak Angin Permen","OTC",4,8,17,14,1.02,FALSE
+"SW2106000916","88 Salep","OTC",3,7,12,15,1.01,FALSE
+"SW2106000476","Lameson 8mg","Patent",10,12,20,132,1,FALSE
+"OBT2111180001","Hexos permen Mint 5","-",4,8,15,41,0.99,FALSE
+"SW2106000449","Komix J Nipis 7ml","Patent",5,12,25,30,0.99,FALSE
+"SW2106001453","Panadol Extra","OTC",3,6,11,8,0.98,FALSE
+"SW2106001611","Tolak Linu Herbal Ori","OTC",5,11,18,16,0.98,FALSE
+"OBT2110210001","Permen Buaya dsb","-",3,8,15,39,0.96,FALSE
+"SW2106000456","Komix Pipermint 7ml","Patent",5,11,20,18,0.96,FALSE
+"OBT2109120001","Tolak Linu Herbal Mint","-",5,10,15,23,0.94,FALSE
+"SW2106000930","Ambeven","OTC",3,7,13,13,0.93,FALSE
+"SW2106002028","Piracetam 1200mg Berno","Generik",10,20,30,90,0.93,FALSE
+"SW2106000859","Ventolin Inhaler","Patent",3,6,10,7,0.92,FALSE
+"OBT2108100004","Tilung Kapsul","-",3,6,10,13,0.9,FALSE
+"SW2106000162","Combantrin 250","Patent",3,7,14,11,0.9,FALSE
+"SW2106001376","Mixagrip Flu","OTC",4,8,14,53,0.9,FALSE
+"SW2106000058","Berea Syr 60ml","Patent",3,6,12,28,0.89,FALSE
+"SW2106000982","Bintang Toedjoe Masuk Angin","OTC",4,14,19,35,0.89,FALSE
+"SW2106000542","Merislon","Patent",6,12,30,14,0.88,FALSE
+"OBT2309220001","Inflo onemed all","-",3,7,12,10,0.87,FALSE
+"SW2106000243","Enbatik","Patent",5,9,15,18,0.86,FALSE
+"SW2106000081","Bronkris","Patent",10,10,20,230,0.85,FALSE
+"SW2106000642","Omegdiar tab","Patent",10,10,20,390,0.85,FALSE
+"SW2106000030","Amoxsan 500mg","Patent",10,10,20,77,0.84,FALSE
+"SW2106001386","Natur E 16s","OTC",4,8,16,25,0.84,FALSE
+"SW2106100007","Hufabethamin Syr 60ml","Patent",8,11,13,14,0.84,FALSE
+"SW2106000330","Genoint Skin Oint","Patent",3,7,11,15,0.83,FALSE
+"SW2106001305","Koyo Cabe","OTC",3,6,11,19,0.82,FALSE
+"SW2106000900","Zentra DM syr 60ml","Patent",3,6,11,24,0.81,FALSE
+"OBT2208280001","Microgest 100mg","-",6,15,25,23,0.8,FALSE
+"SW2106001239","Hot In Tube 60gr Ori","OTC",2,5,10,10,0.79,FALSE
+"SW2106001402","Nutrive Benecol ALL 100ml","OTC",6,8,18,13,0.79,FALSE
+"SW2106000667","Paratusin Syr 60ml","Patent",3,5,10,12,0.78,FALSE
+"OBT2108090046","Desloratadine 5mg Novell","Generik",10,13,29,112,0.76,FALSE
+"SW2106001419","Obh Combi Plus Dws 60ml Menthol","OTC",2,13,17,20,0.76,FALSE
+"SW2106001483","Promag suspensi 7ml","OTC",6,11,20,25,0.76,FALSE
+"SW2106001002","Bodrex Migra","OTC",3,6,11,34,0.74,FALSE
+"SW2106001124","Egoji Gummy Strawberry","OTC",3,5,10,16,0.74,FALSE
+"SW2106001302","Konidin Tab 4s","OTC",4,7,12,45,0.74,FALSE
+"SW2106001373","Milagros","OTC",3,6,10,8,0.74,FALSE
+"SW2106001171","Freshcare Original","OTC",2,5,10,22,0.73,FALSE
+"SW2106000549","Microlax gel","Patent",3,5,11,14,0.72,FALSE
+"SW2106000912","Zoralin Cream 10gr","Patent",2,5,9,7,0.72,FALSE
+"SW2106001563","Seruni","OTC",4,10,20,16,0.72,FALSE
+"SW2106001650","Vicks Vaporub 10gr","OTC",3,5,9,12,0.71,FALSE
+"SW2106000074","Bioplacenton 15gr","Patent",2,5,9,7,0.7,FALSE
+"SW2106002378","Mbk Silver","Kosmetik",4,12,15,38,0.7,FALSE
+"SW2106001240","Hot In Tube 60gr Strong","OTC",2,5,8,9,0.69,FALSE
+"SW2106001134","Entrostop Anak","OTC",3,7,13,13,0.68,FALSE
+"SW2106001436","Oskadon Sp","OTC",3,7,13,11,0.68,FALSE
+"SW2106000067","Betason N","Patent",2,5,9,14,0.67,FALSE
+"OBT2112090003","Masker Duckbill Putih 50s","-",2,5,9,6,0.65,FALSE
+"SW2106001649","Vicks Inhaler","OTC",2,5,9,6,0.65,FALSE
+"SW2106001679","Wood Permen ALL","OTC",3,6,10,10,0.65,FALSE
+"SW2106001882","Gentamycin sk FM BRN","Generik",2,5,9,15,0.65,FALSE
+"SW2106000816","Thiamycin","Patent",3,10,17,29,0.64,FALSE
+"SW2106002377","Mbk Putih","Kosmetik",4,12,21,22,0.64,FALSE
+"OBT2303020002","Bye bye fever dewasa","-",3,5,9,9,0.63,FALSE
+"SW2106000097","Buscopan Plus tab","Patent",4,8,12,20,0.63,FALSE
+"SW2106000546","Mextril Tab","Patent",3,6,10,27,0.63,FALSE
+"SW2106001647","Vicks F44 Dws 54ml","OTC",2,4,9,17,0.63,FALSE
+"SW2106000593","Nephrolit Strip","Patent",3,6,10,8,0.62,FALSE
+"SW2106001135","Entrostop 10s","OTC",2,5,9,10,0.62,FALSE
+"SW2106000177","Curcuma Tab 12s","Patent",3,6,10,10,0.61,FALSE
+"OBT2108170004","Ondansetron 4mg Infion","Generik",0,10,20,20,0.59,FALSE
+"SW2106001148","Feminax","OTC",3,6,11,14,0.59,FALSE
+"SW2106001412","Obh Combi Berdahak 100ml","OTC",2,4,8,7,0.58,FALSE
+"SW2106000020","Alletrol TM","Patent",2,5,8,24,0.57,FALSE
+"SW2106000086","Bufacomb Iob","Patent",2,4,8,27,0.56,FALSE
+"SW2106000764","Sanmol Drops","Patent",2,4,7,16,0.56,FALSE
+"SW2106000999","Bodrex Flu Batuk berdahak","OTC",3,5,9,21,0.56,FALSE
+"SW2106000046","Azovir Cr 5gr","Patent",2,4,8,6,0.55,FALSE
+"SW2106000219","Diapet 10s","Patent",2,4,8,12,0.55,FALSE
+"SW2106000967","Betadin 5ml","OTC",2,6,10,12,0.55,FALSE
+"SW2106000413","Itrabat","Patent",3,5,9,13,0.54,FALSE
+"SW2106000450","Komix Jahe 7ml","Patent",3,8,14,47,0.54,FALSE
+"SW2106001272","Kalpanax Krim 5gr","OTC",2,4,8,6,0.54,FALSE
+"SW2106001384","Mylanta Tab","OTC",2,6,11,9,0.53,FALSE
+"OBT2111180002","NanoNano permen jeruk ","-",2,5,8,15,0.52,FALSE
+"SW2106001608","Tolak Angin Flu","OTC",3,7,13,19,0.52,FALSE
+"SW2106100032","Paramex Nyeri Otot","OTC",3,5,9,27,0.52,FALSE
+"SW2106000599","Neurobion Inj 5000","Patent",3,6,11,11,0.5,FALSE
+"SW2106000736","Proris Syr","Patent",2,3,7,5,0.5,FALSE
+"SW2106001179","Gajah Salicyl Menthol 100gr","OTC",2,4,7,5,0.5,FALSE
+"SW2106001303","Koolfever Anak","OTC",3,5,10,37,0.5,FALSE
+"SW2106001422","Obh Tropica Plus Anak Straw 60ml","OTC",2,3,6,31,0.5,FALSE
+"SW2106001646","Vicks F44 Dws 27ml","OTC",2,4,7,9,0.5,FALSE
+"SW2106000257","Erlamicetin Tt","Patent",2,5,9,6,0.49,FALSE
+"SW2106000786","Siladex M&e Hijau 60ml","Patent",2,4,6,7,0.49,FALSE
+"SW2106001000","Bodrex Flu Batuk PE","OTC",3,5,8,17,0.49,FALSE
+"SW2106001697","Acyclovir Cream","Generik",2,5,8,6,0.49,FALSE
+"SW2106001012","Caladin Lotion 60ml","OTC",2,4,7,12,0.48,FALSE
+"SW2106000196","Demacolin Syr","Patent",2,4,7,13,0.47,FALSE
+"SW2106000684","Pharolit","Patent",5,10,22,50,0.47,FALSE
+"SW2106001123","Egoji Gummy Jeruk","OTC",2,4,8,6,0.47,FALSE
+"SW2106001227","Herocyn 85gr","OTC",2,4,6,8,0.47,FALSE
+"SW2106001470","Pil Kita","OTC",3,7,12,20,0.47,FALSE
+"SW2106001692","Acyclovir 200mg Novel","Generik",0,10,20,130,0.47,FALSE
+"OBT2308230001","Freshcare Smash Hot","-",2,5,10,7,0.46,FALSE
+"SW2106000252","Ericfil 100mg","Patent",2,5,8,9,0.46,FALSE
+"SW2106000442","Kloderma Oint 5gr","Patent",2,3,6,7,0.46,FALSE
+"SW2106001050","Cooling 5 Plus","OTC",2,5,9,6,0.46,FALSE
+"SW2106001139","Ester C 4s","OTC",2,4,8,6,0.46,FALSE
+"SW2106001361","Madu TJ Murni 150gr","OTC",2,4,7,11,0.46,FALSE
+"OBT2501140001","IPI Vitamin D3 1000 30 s","-",2,4,7,17,0.45,FALSE
+"SW2106001122","Dulcolax 4s","OTC",2,4,9,17,0.45,FALSE
+"SW2106001237","Hot In Tube 120gr Strong","OTC",2,3,6,8,0.45,FALSE
+"OBT2211200001","Ketoconazole 2% cr 15gr novell","-",2,4,7,818,0.44,FALSE
+"OBT2501160001","Youvit curcuma vitamin kids","-",2,4,6,8,0.44,FALSE
+"SW2106000589","Nebacetin Powder 5gr","Patent",2,4,7,10,0.44,FALSE
+"SW2106001577","Stop Cold","OTC",3,6,11,8,0.44,FALSE
+"OBT2201200003","Dragon Menthol HAP 8gr ","-",2,4,8,15,0.43,FALSE
+"SW2106001533","Salonpas Hijau 5x2 lembar","OTC",2,4,7,13,0.43,FALSE
+"SW2106000087","Bufacort N","Patent",2,4,8,12,0.42,FALSE
+"SW2106000132","Cendo Lyteers 15ml","Patent",2,4,6,6,0.42,FALSE
+"SW2106000867","Vital Tt","Patent",2,3,6,6,0.42,FALSE
+"SW2106001278","Kapak 3ml","OTC",3,4,6,11,0.42,FALSE
+"SW2106001477","Polident Adhesive 20gr","OTC",2,3,6,4,0.42,FALSE
+"SW2106001512","Safecare Aromatherapy 10ml","OTC",2,3,6,4,0.42,FALSE
+"OBT2209260002","Spuit 20cc","-",2,7,15,23,0.41,FALSE
+"OBT2412190001","Niacef gel ","-",2,3,6,4,0.41,FALSE
+"SW2106000803","Sucralfat syr Dexa","Patent",2,4,6,5,0.41,FALSE
+"SW2106000864","Viostin","Patent",5,5,10,20,0.41,FALSE
+"SW2106001021","Cdr Jeruk 10s","OTC",2,3,7,11,0.41,FALSE
+"SW2106001049","Contrexin Tab","OTC",3,5,9,30,0.41,FALSE
+"SW2106001626","Ultrasiline 5gr","OTC",2,4,6,15,0.41,FALSE
+"SW2106001914","Hydrocortison 2,5% 5gr Kalbe","Generik",2,4,7,5,0.41,FALSE
+"SW2106000944","Asepso Sabun 80gr","OTC",2,3,6,9,0.4,FALSE
+"SW2106000580","Mytaderm","Patent",2,5,8,23,0.39,FALSE
+"SW2106001207","Hansaplast Roll 1m","OTC",2,4,7,59,0.39,FALSE
+"SW2106001451","Panadol Biru","OTC",2,4,7,8,0.39,FALSE
+"SW2106001593","Tempra Syr 60ml","OTC",1,3,6,11,0.39,FALSE
+"SW2106000256","Erlamicetin Sm","Patent",2,3,7,27,0.38,FALSE
+"SW2106000934","Andalan FE Pil KB","OTC",2,4,7,11,0.38,FALSE
+"SW2106001318","Lang Gpu 60ml","OTC",2,3,5,8,0.38,FALSE
+"OBT2206120001","Insto Cool 7,5ml","-",2,3,5,14,0.37,FALSE
+"SW2106000333","Gentasolon","Patent",2,3,5,7,0.37,FALSE
+"SW2106000446","Komix Herbal Ori 15ml Tube","Patent",4,6,11,20,0.37,FALSE
+"SW2106000578","Mycoral Zalf 5gr","Patent",2,3,7,8,0.37,FALSE
+"SW2106001317","Lang Gpu 30ml ","OTC",2,3,5,8,0.37,FALSE
+"SW2106001578","Strepsils Cool Menthol 8s","OTC",2,3,7,6,0.37,FALSE
+"OBT2211220001","Ericfil 50mg","-",2,4,6,12,0.36,FALSE
+"SW2106000588","Nebacetin Ointment 5gr","Patent",1,3,5,9,0.36,FALSE
+"SW2106001379","My Baby M.Telon Plus 60ml","OTC",1,3,5,4,0.36,FALSE
+"SW2106001447","Pagoda Mint 20gr","OTC",2,3,7,4,0.36,FALSE
+"SW2106001475","Poldanmig","OTC",2,4,8,11,0.36,FALSE
+"SW2106000115","Cataflam 25mg","Patent",2,6,10,7,0.35,FALSE
+"SW2106001127","Em Kapsul","OTC",2,3,6,11,0.35,FALSE
+"SW2106001267","Kakak Tua Obat Gigi","OTC",2,3,6,7,0.35,FALSE
+"SW2106001325","Lang Kp 120ml","OTC",1,3,5,12,0.35,FALSE
+"SW2106001342","Laserin 60ml","OTC",2,3,6,5,0.35,FALSE
+"SW2106001498","Renovit Gold strip 4s","OTC",2,5,7,25,0.35,FALSE
+"SW2106001673","Welmove","OTC",2,3,5,17,0.35,FALSE
+"OBT2206020001","Curvit kaplet","-",1,3,5,5,0.34,FALSE
+"SW2106001181","Geliga Balsem 20gr","OTC",2,3,5,14,0.34,FALSE
+"SW2106001383","Mylanta Syr 50ml","OTC",1,3,6,5,0.34,FALSE
+"SW2106001430","Obh Tropica Extra Strwbery 60ml","OTC",1,3,6,6,0.34,FALSE
+"SW2106100027","Folamil Genio 30s","Patent",1,3,5,5,0.34,FALSE
+"SW2106000755","Rhinos Junior Syr 60ml","Patent",1,3,5,5,0.33,FALSE
+"SW2106001301","Konidin Permen Strongmint","OTC",2,4,8,18,0.33,FALSE
+"SW2106001388","Natur E 300IU 16s","OTC",4,4,8,6,0.33,FALSE
+"SW2106000372","Hufafural syr 60ml","Patent",1,3,5,7,0.32,FALSE
+"SW2106000301","Flagystatin Ovula","Patent",2,4,6,6,0.31,FALSE
+"SW2106000785","Siladex M e Hijau 30ml","Patent",1,4,11,11,0.31,FALSE
+"SW2106001304","Koolfever Bayi","OTC",2,4,8,18,0.31,FALSE
+"SW2106001676","Wood Antitusive 60ml","OTC",1,3,5,6,0.31,FALSE
+"OBT2310170001","Econazine cr","-",1,3,4,22,0.3,FALSE
+"SW2106000149","Cito Gom / gentian violet","Patent",1,3,5,12,0.3,FALSE
+"SW2106000378","Hufagripp Pilek 60ml","Patent",1,3,6,14,0.3,FALSE
+"SW2106000787","Silex Syr 100ml","Patent",1,2,4,5,0.3,FALSE
+"SW2106000874","Vitamin C 1000mg Sido Muncul","Patent",1,3,6,15,0.3,FALSE
+"SW2106001270","Kalpanak Salep 6gr","OTC",2,3,5,13,0.3,FALSE
+"SW2106001536","Salonpas Hot 5x2 lbr","OTC",2,4,8,12,0.3,FALSE
+"SW2106001597","Termorex Plus 60ml","OTC",1,3,5,4,0.3,FALSE
+"SW2106000425","Kandistatin Susp","Patent",1,3,5,11,0.29,FALSE
+"SW2106000734","Proris 200mg Caplet","Patent",2,3,5,14,0.29,FALSE
+"SW2106001111","Dragon HAP H1 5gr","OTC",2,4,6,5,0.29,FALSE
+"OBT2208110003","Prokids Gummy Anggur","-",1,3,7,5,0.28,FALSE
+"SW2106000255","Erlamicetin Plus TM","Patent",2,3,5,10,0.28,FALSE
+"SW2106000592","Neo Vedrin Drop 10ml","Patent",1,3,5,7,0.28,FALSE
+"SW2106000950","Avail Pantiliner / Hijau","OTC",1,3,4,29,0.28,FALSE
+"SW2106001172","Freshcare Splash Fruity","OTC",1,3,5,24,0.28,FALSE
+"SW2106001236","Hot In Tube 120Gr Ori","OTC",1,3,5,18,0.28,FALSE
+"OBT2110220003","Scabimite Black Soap ","-",1,2,4,4,0.27,FALSE
+"OBT2402040001","L-Vit D3","-",1,2,4,4,0.27,FALSE
+"SW2106000019","Alletrol Sm","Patent",1,2,4,3,0.27,FALSE
+"SW2106000780","Siladex Att Merah 60ml","Patent",1,3,5,9,0.27,FALSE
+"SW2106000863","Vesperum tb","Patent",1,3,6,196,0.27,FALSE
+"SW2106001380","My Baby M Telon Plus 90ml","OTC",1,3,4,9,0.27,FALSE
+"SW2106001452","Panadol Cold&flu","OTC",1,2,5,14,0.27,FALSE
+"SW2106001596","Termorex Plus 30ml","OTC",1,10,12,21,0.27,FALSE
+"OBT2202230004","Zelona Cream 20gr","-",1,3,5,23,0.26,FALSE
+"OBT2303170001","Etawalin 200gr","-",1,2,4,5,0.26,FALSE
+"OBT2407260002","Imboost kids mixberry 21s","-",1,2,4,5,0.26,FALSE
+"SW2106001182","Geliga Balsem 40gr","OTC",1,2,5,21,0.26,FALSE
+"SW2106001327","Lang Kp 210 Ml","OTC",1,2,4,5,0.26,FALSE
+"SW2106001409","Obh Combi Anak 60ml Jeruk","OTC",1,3,5,5,0.26,FALSE
+"OBT2108160005","FreshCare Lavender","-",1,2,5,13,0.25,FALSE
+"OBT2201200004","Siladex Antitussive 30ml","-",1,4,12,12,0.25,FALSE
+"OBT2207250008","Fluconazole 150mg novell","-",2,5,7,19,0.25,FALSE
+"OBT2305210002","Tisu ","-",1,3,4,11,0.25,FALSE
+"OBT2402190001","Fufang ejiao jiang 20ml","-",2,4,6,13,0.25,FALSE
+"OBT2403240001","Double spike onemed","-",1,2,4,9,0.25,FALSE
+"SW2106000091","Bufamoxy Dry Syr 60ml","Patent",1,3,4,17,0.25,FALSE
+"SW2106000106","Callusol","Patent",1,2,4,4,0.25,FALSE
+"SW2106001130","Enervon Active 4s","OTC",2,3,6,32,0.25,FALSE
+"SW2106001276","Kapak 14ml","OTC",1,3,4,7,0.25,FALSE
+"SW2106001280","Kapak 5ml","OTC",1,2,4,7,0.25,FALSE
+"SW2106001478","Procold Flu 6s","OTC",2,3,6,9,0.25,FALSE
+"SW2106001592","Tempra Syr 30ml","OTC",1,2,4,5,0.25,FALSE
+"SW2106001616","Tresnojoyo Balsem 20g","OTC",1,3,5,8,0.25,FALSE
+"SW2106000756","Rhinos Neo Drop 10ml","Patent",1,2,4,7,0.24,FALSE
+"SW2106001244","Ichtyol","OTC",1,2,4,5,0.24,FALSE
+"SW2106001269","Larutan kaki 3 500ml","OTC",1,3,5,4,0.24,FALSE
+"SW2106001279","Kapak 56ml","OTC",1,2,4,5,0.24,FALSE
+"SW2106001281","Kapsida Kembang Bulan","OTC",1,3,5,13,0.24,FALSE
+"SW2106001335","Lang Sitronela 60ml","OTC",1,3,4,13,0.24,FALSE
+"SW2106001651","Vicks Vaporub 25gr","OTC",1,2,5,3,0.24,FALSE
+"SW2106000283","Fasidol Syr 60ml","Patent",1,3,5,5,0.23,FALSE
+"SW2106000492","Lerzin Syr 60ml","Patent",1,2,5,7,0.23,FALSE
+"SW2106000506","Lisovit syr 60ml","Patent",1,2,4,13,0.23,FALSE
+"SW2106000663","Pamol 125 Supp Anak","Patent",2,4,7,6,0.23,FALSE
+"SW2106000924","Actifed Expectorant 60ml","OTC",1,2,4,4,0.23,FALSE
+"SW2106000941","Apialys 100ml","OTC",1,3,5,4,0.23,FALSE
+"SW2106001014","Caladin Powder 100gr","OTC",1,2,4,4,0.23,FALSE
+"SW2106001146","Fatigon new 6s","OTC",2,3,6,6,0.23,FALSE
+"SW2106001147","Fatigon Spirit","OTC",2,3,5,13,0.23,FALSE
+"SW2106001511","Rohto Tm 7ml","OTC",1,2,4,4,0.23,FALSE
+"OBT2106220002","Kapsul Kutuk 30 s","-",1,2,4,8,0.22,FALSE
+"SW2106001362","Madu TJ Murni 250gr","OTC",1,2,4,3,0.22,FALSE
+"SW2106001370","Medicated Oil 20ml","OTC",1,2,5,4,0.22,FALSE
+"SW2106001378","My Baby M Telon Plus 150ml","OTC",1,2,4,5,0.22,FALSE
+"OBT2202130001","Ipi Vit D3 1000 75s","-",1,3,5,11,0.21,FALSE
+"OBT2207190002","Madu Angkak plus mujarob","-",1,2,4,6,0.21,FALSE
+"SW2106000331","Genoint TM","Patent",2,3,4,7,0.21,FALSE
+"SW2106000711","Praxion 120mg Syr 60ml","Patent",1,2,4,3,0.21,FALSE
+"SW2106000771","Scabimite 5% 10gr","Patent",1,2,4,5,0.21,FALSE
+"SW2106000970","Betadin Kumur 100ml","OTC",1,2,4,4,0.21,FALSE
+"SW2106001256","Inza","OTC",2,4,5,16,0.21,FALSE
+"SW2106001479","Procold Flu batuk 6s","OTC",2,3,6,7,0.21,FALSE
+"SW2106001517","Sakatonik Abc Tab Anggur","OTC",1,2,4,4,0.21,FALSE
+"SW2106001520","Sakatonik Abc Tab Strowbery","OTC",1,2,4,3,0.21,FALSE
+"SW2106001677","Wood Expectoran 60ml","OTC",1,2,4,5,0.21,FALSE
+"SW2106001911","Hydrocortison 1% 5gr Kalbe","Generik",1,2,4,13,0.21,FALSE
+"OBT2106180002","Larutan Kaki 3 200 ml","-",2,3,5,8,0.2,FALSE
+"OBT2210230001","Clobetasol Propionate 0,05%  10gr salep","-",1,3,5,4,0.2,FALSE
+"SW2106000232","Dulcolax Supp Dws","Patent",1,3,5,7,0.2,FALSE
+"SW2106000314","Forumen TT","Patent",1,2,4,3,0.2,FALSE
+"SW2106000379","Hufagripp Tmp 60ml","Patent",1,2,4,9,0.2,FALSE
+"SW2106000441","Kloderma Oint 10gr","Patent",1,2,3,7,0.2,FALSE
+"SW2106000701","Polysilane 100ml","Patent",1,2,4,6,0.2,FALSE
+"SW2106000782","Siladex C&c Biru 60ml","Patent",1,2,4,7,0.2,FALSE
+"SW2106000921","Acnol Lotion 10ml","OTC",1,2,4,4,0.2,FALSE
+"SW2106001307","Lactacyd baby 60ml biru","OTC",1,2,4,4,0.2,FALSE
+"SW2106001644","Vicks F44 Anak 54ml Strawberry","OTC",1,2,4,10,0.2,FALSE
+"SW2106002359","JF Sulfur Dermamed 90gr","Kosmetik",1,2,3,3,0.2,FALSE
+"SW2106000435","Ketomed Scalp Sol 60ml","Patent",1,2,4,3,0.19,FALSE
+"SW2106000490","Laxing 4s","Patent",1,3,4,25,0.19,FALSE
+"SW2106000665","Panadol Anak","Patent",1,2,4,8,0.19,FALSE
+"SW2106000911","Zolagel","Patent",2,3,4,9,0.19,FALSE
+"SW2106000923","Actifed Att Cs Merah 60ml","OTC",1,2,4,4,0.19,FALSE
+"SW2106000936","Andalan Lactasi","OTC",1,2,4,26,0.19,FALSE
+"SW2106001109","Diapet NR 4s","OTC",1,2,5,4,0.19,FALSE
+"SW2106001203","Hansaplast Koyo Hangat RI","OTC",1,2,4,7,0.19,FALSE
+"SW2106001261","Ipi Vit B12","OTC",1,2,4,3,0.19,FALSE
+"SW2106001275","Kapak 10ml","OTC",1,2,3,7,0.19,FALSE
+"SW2106001519","Sakatonik Abc Tab Jeruk","OTC",1,2,4,5,0.19,FALSE
+"SW2106001584","Tawon Dd","OTC",1,2,4,4,0.19,FALSE
+"SW2106001591","Tempra Forte Syr 60ml","OTC",1,2,3,12,0.19,FALSE
+"SW2106001645","Vicks F44 Dws 100ml","OTC",1,2,3,9,0.19,FALSE
+"OBT2203110001","OB Combi Antitussive 60ml","-",1,2,4,3,0.18,FALSE
+"SW2106000157","Coldrexin Syr 60ml","Patent",1,2,3,6,0.18,FALSE
+"SW2106000418","Kalcinol N 5gr","Patent",1,2,3,6,0.18,FALSE
+"SW2106000959","Batugin Elixir 300ml","OTC",1,2,3,4,0.18,FALSE
+"SW2106001371","Medicated Oil 40ml","OTC",1,2,3,5,0.18,FALSE
+"SW2106002667","Zaitun Tursina 60ml","Herbal",1,2,5,8,0.18,FALSE
+"OBT2112230005","Selection Cotton Bud Baby 100pcs","-",1,2,4,3,0.17,FALSE
+"OBT2207110002","Resida cair 10ml","-",1,2,3,9,0.17,FALSE
+"OBT2212090004","Cessa baby merah","-",1,2,4,8,0.17,FALSE
+"SW2106000655","Oviskin n cr 5g","Patent",1,3,4,7,0.17,FALSE
+"SW2106000712","Praxion Forte 250mg syr 60ml","Patent",1,2,3,5,0.17,FALSE
+"SW2106000754","Neo Rheumacyl Neuro","Patent",1,2,4,7,0.17,FALSE
+"SW2106001023","CDR Strip 2s","OTC",1,3,5,9,0.17,FALSE
+"SW2106001218","Herborist Aromatherapy Lemon","OTC",1,2,4,19,0.17,FALSE
+"SW2106001222","Herborist minyak zaitun 150ml","OTC",1,2,3,3,0.17,FALSE
+"SW2106001448","Pagoda Salep","OTC",1,3,3,5,0.17,FALSE
+"SW2106001518","Sakatonik Abc Tab Antariksa","OTC",1,2,3,5,0.17,FALSE
+"SW2106100006","Nellco Special 100ml","-",1,2,3,4,0.17,FALSE
+"SW2106100030","Cooling 5 Coolmit","OTC",1,2,3,3,0.17,FALSE
+"OBT2110190002","Octenilin 10gr","-",1,2,3,4,0.16,FALSE
+"OBT2208110004","Prokids Gummy Strawberry","-",1,2,4,5,0.16,FALSE
+"SW2106000128","Cendo Catarlent 5ml","Patent",1,2,3,5,0.16,FALSE
+"SW2106000244","Enbatik SK 10gr","Patent",1,2,4,21,0.16,FALSE
+"SW2106000484","Lasal Expc 100ml","Patent",1,2,3,3,0.16,FALSE
+"SW2106000735","Proris Forte Syr","Patent",1,2,3,10,0.16,FALSE
+"SW2106001035","Cito Salicyl parfume 50gr","OTC",1,3,4,4,0.16,FALSE
+"SW2106001112","Dragon HSB 20gr","OTC",1,2,3,6,0.16,FALSE
+"SW2106001153","Fitkom Anggur 21tab","OTC",1,2,3,3,0.16,FALSE
+"SW2106001429","Obh Tropica Extra Jeruk 60ml","OTC",1,2,3,4,0.16,FALSE
+"SW2106001580","Strepsils Honey Lemon Soothing 8s","OTC",1,2,4,4,0.16,FALSE
+"SW2106001643","Vicks F44 Anak 27ml Strawberry","OTC",1,2,3,3,0.16,FALSE
+"SW2106002366","Kemiriku Minyak Rambut 100ml","Kosmetik",1,2,3,6,0.16,FALSE
+"OBT2106180003","Scott Emultion Jeruk 200ml","-",1,2,3,4,0.15,FALSE
+"SW2106000205","Desoximetasone 0,25% 15gr DM","Patent",1,2,3,9,0.15,FALSE
+"SW2106000480","Lapifed Expect 60ml","Patent",1,2,3,7,0.15,FALSE
+"SW2106000517","Medi-Klin Gel 15g","Patent",1,2,3,3,0.15,FALSE
+"SW2106001013","Caladin Lotion 95ml","OTC",1,2,3,13,0.15,FALSE
+"SW2106001115","Dragon Kp 60ml","OTC",1,2,3,8,0.15,FALSE
+"SW2106001170","Freshcare Miyak Kayu Putih","OTC",1,2,3,12,0.15,FALSE
+"SW2106001546","Saridon 4s","OTC",1,3,5,22,0.15,FALSE
+"SW2106001652","Vicks Vaporub 50gr","OTC",1,2,3,3,0.15,FALSE
+"OBT2108210081","Berotec 10mg","Patent",1,1,2,2,0.14,FALSE
+"OBT2109260001","Nisagon Cream 5gr","-",1,2,4,7,0.14,FALSE
+"OBT2306190001","SGM Ananda gain 100 400gr","-",1,2,3,4,0.14,FALSE
+"SW2106000317","Fungiderm 5gr","Patent",1,2,3,4,0.14,FALSE
+"SW2106000350","Guanistrep","Patent",1,2,3,3,0.14,FALSE
+"SW2106000479","Lapifed Dm 100ml","Patent",1,2,3,6,0.14,FALSE
+"SW2106001168","Freshcare Green Tea","OTC",1,2,3,8,0.14,FALSE
+"SW2106001341","Laserin 30ml","OTC",1,2,4,3,0.14,FALSE
+"SW2106001662","Vitalong c","OTC",1,2,3,3,0.14,FALSE
+"SW2106002336","Tropicana Slim Diabetic 25s","Susu",1,2,3,3,0.14,FALSE
+"SW2106002399","Selsun Yellow Double Impact 60","Kosmetik",1,2,3,3,0.14,FALSE
+"OBT2108160006","Ventolin Nebules 2,5mg","-",1,2,3,4,0.13,FALSE
+"SW2106000189","De Cough Strawberry 60ml","Patent",1,1,3,6,0.13,FALSE
+"SW2106000201","Dermatix Ultra 5gr","Patent",1,2,3,4,0.13,FALSE
+"SW2106000440","Kloderma Cream 5Gr","Patent",1,2,3,3,0.13,FALSE
+"SW2106000491","Lelap","Patent",1,2,4,8,0.13,FALSE
+"SW2106001051","Cooling 5 Cherry","OTC",1,2,3,3,0.13,FALSE
+"SW2106001258","Ipi Vit A","OTC",1,2,2,13,0.13,FALSE
+"SW2106001324","Lang Inhaler","OTC",1,2,3,6,0.13,FALSE
+"SW2106001403","Ob Herbal 100ml","OTC",1,2,3,5,0.13,FALSE
+"SW2106001594","Termorex 60ml","OTC",1,2,4,9,0.13,FALSE
+"SW2106100022","Plossa Biru 8ml","OTC",1,2,4,3,0.13,FALSE
+"SW2106000094","Bufect Forte Syr 50ml","Patent",1,2,3,9,0.12,FALSE
+"SW2106000139","Cendo Xitrol oint 3,5gr","Patent",1,2,2,3,0.12,FALSE
+"SW2106000158","Colfin Syr 60ml","Patent",1,2,3,12,0.12,FALSE
+"SW2106000184","Dapyrin Syr 60ml","Patent",1,1,3,2,0.12,FALSE
+"SW2106000408","Inpepsa Syr 100ml","Patent",1,2,2,3,0.12,FALSE
+"SW2106000430","Keji Beling Borobudur","Patent",1,2,3,17,0.12,FALSE
+"SW2106000459","Kutilos","Patent",1,1,3,2,0.12,FALSE
+"SW2106000933","Anakonidin Obh 60ml Strawberry","OTC",1,2,3,11,0.12,FALSE
+"SW2106000956","Balpirik Merah 20gr","OTC",1,2,3,6,0.12,FALSE
+"SW2106001177","Gajah Mkp 30ml","OTC",1,1,2,10,0.12,FALSE
+"SW2106001225","Herocyn 150gr","OTC",1,1,2,6,0.12,FALSE
+"SW2106001228","Herocyn Baby 100gr","OTC",1,1,2,3,0.12,FALSE
+"SW2106001344","Laserin Madu 60ml","OTC",1,2,2,3,0.12,FALSE
+"SW2106001349","Lion Head 31gr","OTC",1,2,2,3,0.12,FALSE
+"SW2106001356","Madu TJ Joybee 100mg Strawberry","OTC",1,1,2,3,0.12,FALSE
+"SW2106001585","Tawon Ee","OTC",1,1,2,8,0.12,FALSE
+"SW2106001617","Tresnojoyo Telon 100ml","OTC",1,1,2,6,0.12,FALSE
+"SW2106002416","Viva Air Mawar 100ml","Kosmetik",1,2,3,6,0.12,FALSE
+"SW2106000327","Gastrucid Syr","Patent",1,1,2,2,0.11,FALSE
+"SW2106000722","Procena 60S","Patent",1,2,2,6,0.11,FALSE
+"SW2106000793","Spasmal","Patent",1,2,3,5,0.11,FALSE
+"SW2106000951","Avail Pembalut Biru","OTC",1,2,3,6,0.11,FALSE
+"SW2106001076","Curvit Syr 60ml","OTC",1,1,2,2,0.11,FALSE
+"SW2106001495","Renovit 4s","OTC",1,2,3,3,0.11,FALSE
+"SW2106002325","SGM BBLR 400gr","Susu",1,2,3,3,0.11,FALSE
+"SW2106000155","Clinovir Cream 5gr","Patent",1,1,2,7,0.1,FALSE
+"SW2106000254","Erladerm N","Patent",1,2,2,3,0.1,FALSE
+"SW2106000504","Liposin ointment 10gr","Patent",1,1,2,5,0.1,FALSE
+"SW2106000703","Polysilane Max PepperMint","Patent",0,3,4,14,0.1,FALSE
+"SW2106000710","Praxion 100mg Drops 15ml","Patent",1,1,2,7,0.1,FALSE
+"SW2106000969","Betadin Feminim 60ml","OTC",1,1,2,2,0.1,FALSE
+"SW2106001340","Laserin 110ml","OTC",1,1,3,7,0.1,FALSE
+"SW2106001404","Ob Herbal 60ml","OTC",1,1,3,7,0.1,FALSE
+"SW2106002337","Tropicana Slim Diabetics 50s","Susu",1,1,2,2,0.1,FALSE
+"SW2106002367","Marcks Bedak Creme","Kosmetik",1,2,3,5,0.1,FALSE
+"SW2106002393","Sabun Hijau Holly 80gr","Kosmetik",1,1,2,7,0.1,FALSE
+"SW2106100062","Vermint 12s","Patent",1,2,3,5,0.1,FALSE
+"OBT2111180003","Zambuk Oint 25gr","-",1,1,3,3,0.09,FALSE
+"OBT2204140001","Cetirizine syr 60ml dexa","-",1,1,2,3,0.09,FALSE
+"OBT2208140001","Permethrin 5% cr 30gr novell","-",1,2,2,4,0.09,FALSE
+"OBT2304050001","Bebio ALL","-",1,1,2,9,0.09,FALSE
+"SW2106000262","Esperson 5gr","Patent",1,1,2,2,0.09,FALSE
+"SW2106000808","Synalten Cream 5gr","Patent",1,1,2,6,0.09,FALSE
+"SW2106000819","Thrombophob Oint 15gr","Patent",1,1,2,4,0.09,FALSE
+"SW2106000878","Vitaquin 5% 15gr","Patent",1,1,2,2,0.09,FALSE
+"SW2106000975","Betadin Salep 10gr","OTC",1,1,2,3,0.09,FALSE
+"SW2106000995","Bisolvon Kids 60ml","OTC",1,1,2,3,0.09,FALSE
+"SW2106001120","Dragon Minyak Urut 60ml","OTC",1,1,2,6,0.09,FALSE
+"SW2106001351","Listerin 100ml Cool Mint","OTC",1,1,2,3,0.09,FALSE
+"SW2106001822","Cefixime Dry Syr 30 ml Etercon-Novell","Generik",1,1,2,2,0.09,FALSE
+"SW2106100023","Plossa Merah 8ml","OTC",1,2,2,10,0.09,FALSE
+"OBT2109090006","Blackmores Pregnacy 60s","-",1,1,2,2,0.08,FALSE
+"OBT2110280007","Thermometer Digital  Omron Mc - 246","-",1,1,2,4,0.08,FALSE
+"OBT2111260002","Mupirocin 2% salep 10gr","-",1,1,2,2,0.08,FALSE
+"OBT2207080002","Permethrin cr 5% 15gr novel","-",1,1,2,4,0.08,FALSE
+"SW2106000003","Acifar Cream 5gr","Patent",1,2,2,9,0.08,FALSE
+"SW2106000361","Herbakof syr 60ml ALL","Patent",1,1,2,4,0.08,FALSE
+"SW2106000628","Nutrafor Chol","Patent",1,1,2,5,0.08,FALSE
+"SW2106000656","Oxoferin solution 30ml","Patent",1,1,2,2,0.08,FALSE
+"SW2106000952","Avail Pembalut Pink","OTC",1,1,2,6,0.08,FALSE
+"SW2106001017","Canesten 10gr","OTC",1,1,2,5,0.08,FALSE
+"SW2106001024","Cerebrofort Gold 100ml Jeruk","OTC",1,1,2,4,0.08,FALSE
+"SW2106001074","Curvit Cl Emultion 175ml","OTC",1,1,2,3,0.08,FALSE
+"SW2106001114","Dragon Kp 30ml","OTC",1,1,2,7,0.08,FALSE
+"SW2106001309","Lactacyd Pink 60ml","OTC",1,1,2,5,0.08,FALSE
+"SW2106001586","Tawon Ff","OTC",1,1,2,9,0.08,FALSE
+"SW2106001833","Chloramphecort H","Generik",1,1,2,8,0.08,FALSE
+"OBT2203250001","Mometasone krim 0,1% 10gr IF-Nv","-",1,1,2,3,0.07,FALSE
+"SW2106000829","Transpulmin BB 20gr","Patent",1,1,2,4,0.07,FALSE
+"SW2106001357","Madu TJ joybee 100ml Jeruk","OTC",1,1,2,2,0.07,FALSE
+"SW2106002324","SGM BBLR 200gr","Susu",1,1,2,4,0.07,FALSE
+"SW2106002651","Sari Kurma Sahara","Herbal",1,1,2,4,0.07,FALSE
+"OBT2108050003","ForCough syr 60ml","-",1,1,2,3,0.06,FALSE
+"SW2106000056","Benzolac 5 5gr","Patent",1,1,2,3,0.05,FALSE
+"OBT2111300002","Cotton Bud Baby 133 Dodo","-",0,1,1,27,0.04,FALSE

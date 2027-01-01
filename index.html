@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retail Operations Analysis</title>
+<meta name="description" content="Which products a pharmacy in Central Java should reorder, and why orders from a Shopee store get cancelled.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%231E7B57' d='M0 2h16v12H0z'/%3E%3Cpath fill='%23E2711D' d='M9 2h4v12H9z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="wrap top">
+  <nav aria-label="Sections">
+    <a href="#shelf" data-t="navShelf"></a><a href="#order" data-t="navOrder"></a><a href="#slow" data-t="navSlow"></a><a href="#months" data-t="navMonths"></a><a href="#online" data-t="navOnline"></a>
+  </nav>
+  <button id="lang" type="button"></button>
+</header>
+<main>
+  <section id="shelf" class="wrap">
+    <h1 data-t="h1"></h1>
+    <p class="lead" data-t="lead"></p>
+    <p class="key"><span><i class="in"></i><span data-t="inStock"></span></span><span><i class="out"></i><span data-t="empty"></span></span></p>
+    <div id="strips" aria-live="polite"></div>
+    <p class="note" data-t="shelfNote"></p>
+  </section>
+
+  <section class="band"><div class="wrap">
+    <h2 data-t="doH"></h2>
+    <ol class="actions"><li data-t="do1"></li><li data-t="do2"></li><li data-t="do3"></li></ol>
+  </div></section>
+
+  <section id="order" class="wrap">
+    <h2 data-t="orderH"></h2>
+    <p data-t="orderP"></p>
+    <div class="controls">
+      <fieldset><legend data-t="lead_"></legend>
+        <label><input type="radio" name="lead" value="1"><span data-t="d1"></span></label>
+        <label><input type="radio" name="lead" value="3" checked><span data-t="d3"></span></label>
+        <label><input type="radio" name="lead" value="7"><span data-t="d7"></span></label>
+      </fieldset>
+      <label class="search"><span data-t="find"></span><input id="q" type="search" autocomplete="off"></label>
+    </div>
+    <p id="orderCount" role="status"></p>
+    <div class="scroll" tabindex="0" role="region" aria-labelledby="orderCount"><table id="orderT"></table></div>
+    <button id="more" type="button" class="plain"></button>
+    <h3 data-t="testH"></h3>
+    <p data-t="testP"></p>
+    <div id="test"></div>
+  </section>
+
+  <section id="slow" class="wrap">
+    <h2 data-t="slowH"></h2>
+    <p data-t="slowP"></p>
+    <div class="scroll" tabindex="0" role="region" data-al="slowH"><table id="slowT"></table></div>
+  </section>
+
+  <section id="months" class="wrap">
+    <h2 data-t="monthsH"></h2>
+    <p data-t="monthsP"></p>
+    <div id="line" class="chart"></div>
+  </section>
+
+  <section id="online" class="wrap">
+    <h2 data-t="onlineH"></h2>
+    <p data-t="onlineP"></p>
+    <div class="two">
+      <div><h3 data-t="reasonH"></h3><div id="reasons"></div></div>
+      <div><h3 data-t="codH"></h3><p class="small" data-t="codP"></p><div id="cod"></div></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <p data-t="limits"></p>
+  <p><span data-t="src"></span> <a href="https://doi.org/10.17632/w6zjtdjk9m.3">IRPD v3</a> (CC BY 4.0), <a href="https://www.kaggle.com/datasets/bakitacos/indonesia-e-commerce-sales-and-shipping-20232025">Indonesia E-Commerce Sales &amp; Shipping</a> (CC BY-SA 4.0). <a href="https://github.com/Febrianggi/retail-operations-analysis" data-t="code"></a></p>
+</footer>
+<div id="tip" role="tooltip" hidden></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
