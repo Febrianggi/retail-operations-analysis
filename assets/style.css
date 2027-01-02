@@ -12,6 +12,13 @@
 [data-theme=dark]{--enamel:#31463c;--enamel2:#26382f;--ink:#eaf4ee;--soft:#bcd0c5;--hi:#ffffff26;--lo:#00000080;--panel:#3a5146;--panel2:#2c4036;--key:#d8d2c1;--key2:#b3ac98;--paper:#dcd5c2;--rule:#beb69f;--paperSoft:#4d4838;--kraft:#a98255;--kraftInk:#1f1408;--well:#e6e1d2;--dim:.5;--focus:#ffb37a;--warn:#8f3503;color-scheme:dark}
 .screen{--ink:#e4f3eb;--soft:#a9c4b7;--line:#25382f;--edge:#82998d;--in:#2f9e70;--out:#e8762a;--third:#6d84db;--tint:#1a2d25;--card:#101c18;--warn:#f5a468;
   --m0:#2a3a33;--m1:#4b3423;--m2:#7d4c23;--m3:#b4682b;--m4:#e48d47;--m5:#ffcb9a}
+/* No grey side bar: pages still scroll by wheel, touch and keys. Only areas that scroll sideways keep a thin bar. */
+@supports not selector(::-webkit-scrollbar) { * { scrollbar-width: thin; } }
+html { scrollbar-width: none; }
+@media (pointer: fine) {
+  ::-webkit-scrollbar { width: 0; height: 6px; }
+  ::-webkit-scrollbar-thumb { border-radius: 3px; background: rgb(128 128 128 / .5); }
+}
 *{box-sizing:border-box}[hidden]{display:none!important}
 html{background:#2b190f}
 body{margin:0;padding:clamp(.5rem,2vw,1.6rem);min-height:100vh;color:var(--ink);font:1.06rem/1.5 Barlow,Arial,sans-serif;background:#4a2d1b url(tex/wood.webp) center/1400px 900px}
